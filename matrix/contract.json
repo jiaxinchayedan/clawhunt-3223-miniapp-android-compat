@@ -1,0 +1,140 @@
+{
+  "schema": "clawhunt-compat-contract/1",
+  "order_id": 3223,
+  "status": "待客户确认",
+  "note": "pages 直接取工单【本单范围】逐字列出的 12 个中文页名；page_map 仅为被测小程序工程的技术路由标识。",
+  "result_enum": [
+    "通过",
+    "问题",
+    "n/a"
+  ],
+  "severity_enum": [
+    "S1阻断",
+    "S2严重",
+    "S3一般"
+  ],
+  "verdict_enum": [
+    "通过",
+    "有问题",
+    "部分未判定",
+    "未采集"
+  ],
+  "source_enum": [
+    "automator 实测（微信开发者工具模拟器）",
+    "未采集"
+  ],
+  "vendor_enum": [
+    "xiaomi",
+    "huawei_honor",
+    "oppo_vivo",
+    "samsung"
+  ],
+  "pages": [
+    "首页",
+    "资源大厅",
+    "资源地图",
+    "发布供需",
+    "活动瀑布流",
+    "活动详情与报名",
+    "电子票",
+    "会员动态",
+    "学院",
+    "我的",
+    "认证",
+    "管家对话"
+  ],
+  "page_map": {
+    "首页": "pages/home/index",
+    "资源大厅": "pages/resources/index",
+    "资源地图": "pages/map/index",
+    "发布供需": "pages/publish/index",
+    "活动瀑布流": "pages/events/index",
+    "活动详情与报名": "pages/event-detail/index",
+    "电子票": "pages/ticket/index",
+    "会员动态": "pages/feed/index",
+    "学院": "pages/academy/index",
+    "我的": "pages/mine/index",
+    "认证": "pages/verify/index",
+    "管家对话": "pages/steward/index"
+  },
+  "page_slug": {
+    "首页": "home",
+    "资源大厅": "resources",
+    "资源地图": "map",
+    "发布供需": "publish",
+    "活动瀑布流": "events",
+    "活动详情与报名": "event-detail",
+    "电子票": "ticket",
+    "会员动态": "feed",
+    "学院": "academy",
+    "我的": "mine",
+    "认证": "verify",
+    "管家对话": "steward"
+  },
+  "checks": [
+    {
+      "key": "font_scale",
+      "name": "字体缩放"
+    },
+    {
+      "key": "gesture_conflict",
+      "name": "全面屏手势冲突"
+    },
+    {
+      "key": "back_behavior",
+      "name": "返回键行为"
+    },
+    {
+      "key": "map_load",
+      "name": "地图加载"
+    },
+    {
+      "key": "image_upload",
+      "name": "图片上传与压缩"
+    },
+    {
+      "key": "scan_checkin",
+      "name": "扫码签到"
+    },
+    {
+      "key": "subscribe_msg",
+      "name": "订阅消息授权弹窗"
+    }
+  ],
+  "input_pages": [
+    "首页",
+    "资源大厅",
+    "发布供需",
+    "活动详情与报名",
+    "会员动态",
+    "认证",
+    "管家对话"
+  ],
+  "scan_page": "电子票",
+  "app_root": "fixtures/mini_app",
+  "stub_app_root": "harness/stub_mini_app",
+  "expected_rows": 48,
+  "expected_devices": 4,
+  "matrix_csv": "matrix/android_compat_matrix.csv",
+  "matrix_md": "matrix/android_compat_matrix.md",
+  "issues_md": "issues/issues.md",
+  "manifest": "screenshots/manifest.json",
+  "fluency": "matrix/fluency.json",
+  "redact_list": "matrix/redact_list.json",
+  "devices_file": "matrix/devices.json",
+  "page_result_map": {
+    "pass": "通过",
+    "fail": "问题",
+    "na": "n/a"
+  },
+  "page_check_keys": {
+    "字体缩放": "font_scale",
+    "返回键行为": "back_behavior",
+    "地图加载": "map_gesture（替代判据，见 harness/config.json 的 substitution_note）",
+    "扫码签到": "scan_code",
+    "订阅消息授权弹窗": "subscribe_msg",
+    "全面屏手势冲突": null,
+    "图片上传与压缩": null
+  },
+  "interface_note": "被测工程 fixtures/mini_app 每页实现 runChecks()，返回 {page, slug, checks:{<key>:{result, detail, ...}}}，result 取值 pass/fail/na；harness 按 page_result_map 归一到本契约的 result_enum。「全面屏手势冲突」与「图片上传与压缩」被测工程未实现，矩阵中记 n/a 并写明原因，需真机人工验证。页面未提供的 phenomenon/steps/expected/actual/severity 由 harness 模板补全并在问题条目中标注「待人工确认」。"
+}

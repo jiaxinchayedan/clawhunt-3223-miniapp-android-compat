@@ -1,0 +1,20 @@
+<view class="page" data-page="{{slug}}">
+  <view class="hd">{{page}}</view>
+  <view class="tip">兼容检查桩页面 · 全部为虚构测试数据</view>
+  <block wx:if="{{hasInput}}">
+    <input class="ipt" placeholder="测试输入框（虚构数据）" />
+  </block>
+  <block wx:if="{{hasMap}}">
+    <map class="map" latitude="31.2304" longitude="121.4737" scale="14"></map>
+  </block>
+  <view class="btns">
+    <button wx:if="{{hasScan}}" size="mini" bindtap="onScan">扫码签到</button>
+    <button wx:if="{{hasUpload}}" size="mini" bindtap="onUpload">上传图片</button>
+    <button wx:if="{{hasSubscribe}}" size="mini" bindtap="onSubscribe">订阅消息</button>
+  </view>
+  <view class="list">
+    <view class="item" wx:for="{{items}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view class="bar">底部固定栏</view>
+  <view class="focus" wx:if="{{focusCheck}}">问题态：{{focusCheck}}</view>
+</view>

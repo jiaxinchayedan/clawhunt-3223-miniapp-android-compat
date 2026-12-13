@@ -1,0 +1,45 @@
+{
+  "schema": "clawhunt-compat-fluency/1",
+  "generated_at": "2026-12-13 13:46:52",
+  "low_end_device_label": "sam",
+  "records": [
+    {
+      "page": "首页",
+      "avg_fps": null,
+      "dropped_frames": null,
+      "sample_seconds": null,
+      "device": "三星 Galaxy A14",
+      "device_serial": "",
+      "sampled_at": "",
+      "perf_screenshot": "",
+      "notes": "未采集：低配真机 FPS 需在真机开启开发者选项「GPU 呈现/帧率显示」后录屏截帧统计；自动化只在微信开发者工具模拟器上运行，模拟器帧率不代表低配真机性能",
+      "status": "未采集",
+      "simulator_sample": {
+        "device": "小米 自定义",
+        "device_label": "mi",
+        "avg_fps": 36,
+        "detail": "已实测一次流畅度：fps=36，frames=22，采样时长=619ms，方式=canvas 2d requestAnimationFrame（结果存于页面 data.fps）",
+        "note": "采样自微信开发者工具模拟器（platform=devtools），不代表低配真机性能，仅作参考"
+      }
+    },
+    {
+      "page": "活动瀑布流",
+      "avg_fps": null,
+      "dropped_frames": null,
+      "sample_seconds": null,
+      "device": "三星 Galaxy A14",
+      "device_serial": "",
+      "sampled_at": "",
+      "perf_screenshot": "",
+      "notes": "未采集：低配真机 FPS 需在真机开启开发者选项「GPU 呈现/帧率显示」后录屏截帧统计；自动化只在微信开发者工具模拟器上运行，模拟器帧率不代表低配真机性能",
+      "status": "未采集",
+      "simulator_sample": {
+        "device": "小米 自定义",
+        "device_label": "mi",
+        "avg_fps": 35,
+        "detail": "已实测一次流畅度：fps=35，frames=21，采样时长=602ms，方式=canvas 2d requestAnimationFrame（结果存于页面 data.fps）",
+        "note": "采样自微信开发者工具模拟器（platform=devtools），不代表低配真机性能，仅作参考"
+      }
+    }
+  ]
+}

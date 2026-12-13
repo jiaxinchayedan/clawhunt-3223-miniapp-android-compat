@@ -1,0 +1,156 @@
+{
+  "schema": "clawhunt-compat-devices/1",
+  "order_id": 3223,
+  "status": "待客户确认",
+  "note": "nominal 字段为计划机型的公开规格标称值（非实测，待客户确认）；measured 字段由 harness/generate.py 从 mp.systemInfo() 写入，未采集的机型 measured 为 null 并附原因。",
+  "devices": [
+    {
+      "label": "mi",
+      "name": "小米 13",
+      "vendor": "xiaomi",
+      "low_end": false,
+      "nominal": {
+        "resolution": "1080x2400",
+        "scale": 3,
+        "rom": "MIUI 14（标称，待确认）",
+        "android": "13（标称，待确认）",
+        "min_touch_px": 132
+      },
+      "measured": {
+        "model": "小米 自定义",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "Android 5.0",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 360,
+        "windowHeight": 654,
+        "screenWidth": 360,
+        "screenHeight": 780,
+        "safeArea": {
+          "top": 24,
+          "left": 0,
+          "right": 360,
+          "bottom": 780,
+          "width": 360,
+          "height": 756
+        },
+        "collected_at": "2026-12-13T05:17:14.031Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    },
+    {
+      "label": "hw",
+      "name": "荣耀 80",
+      "vendor": "huawei_honor",
+      "low_end": false,
+      "nominal": {
+        "resolution": "1080x2400",
+        "scale": 3,
+        "rom": "MagicOS 7（标称，待确认）",
+        "android": "12（标称，待确认）",
+        "min_touch_px": 132
+      },
+      "measured": {
+        "model": "华为/荣耀 自定义",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "Android 5.0",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 360,
+        "windowHeight": 654,
+        "screenWidth": 360,
+        "screenHeight": 780,
+        "safeArea": {
+          "top": 24,
+          "left": 0,
+          "right": 360,
+          "bottom": 780,
+          "width": 360,
+          "height": 756
+        },
+        "collected_at": "2026-12-13T05:19:51.514Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    },
+    {
+      "label": "ov",
+      "name": "OPPO Reno9",
+      "vendor": "oppo_vivo",
+      "low_end": false,
+      "nominal": {
+        "resolution": "1080x2412",
+        "scale": 3,
+        "rom": "ColorOS 13（标称，待确认）",
+        "android": "13（标称，待确认）",
+        "min_touch_px": 132
+      },
+      "measured": {
+        "model": "OPPO/vivo 自定义",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "Android 5.0",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 360,
+        "windowHeight": 674,
+        "screenWidth": 360,
+        "screenHeight": 800,
+        "safeArea": {
+          "top": 24,
+          "left": 0,
+          "right": 360,
+          "bottom": 800,
+          "width": 360,
+          "height": 776
+        },
+        "collected_at": "2026-12-13T05:22:18.478Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    },
+    {
+      "label": "sam",
+      "name": "三星 Galaxy A14",
+      "vendor": "samsung",
+      "low_end": true,
+      "nominal": {
+        "resolution": "720x1600",
+        "scale": 2,
+        "rom": "One UI Core 5（标称，待确认）",
+        "android": "13（标称，待确认）",
+        "min_touch_px": 88
+      },
+      "measured": {
+        "model": "三星低配 自定义",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "Android 5.0",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 2,
+        "windowWidth": 360,
+        "windowHeight": 674,
+        "screenWidth": 360,
+        "screenHeight": 800,
+        "safeArea": {
+          "top": 24,
+          "left": 0,
+          "right": 360,
+          "bottom": 800,
+          "width": 360,
+          "height": 776
+        },
+        "collected_at": "2026-12-13T05:24:21.247Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    }
+  ]
+}
