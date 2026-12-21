@@ -1,3 +1,8 @@
 {
-  "navigationBarTitleText": "电子票"
+  "navigationBarTitleText": "电子票",
+  "usingComponents": {
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-image": "tdesign-miniprogram/image/image",
+    "t-tag": "tdesign-miniprogram/tag/tag"
+  }
 }

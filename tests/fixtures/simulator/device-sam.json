@@ -1,0 +1,1107 @@
+{
+  "schema": "clawhunt-compat-device-export/1",
+  "order_id": 3223,
+  "exported_at": "2026-12-20T10:00:00+08:00",
+  "device": {
+    "label": "sam",
+    "model": "SM-A145F 自定义",
+    "brand": "samsung",
+    "system": "Android 5.0",
+    "rom": "One UI Core 5.1",
+    "wechat_version": "8.0.5",
+    "sdk_version": "3.5.8",
+    "pixel_ratio": 2,
+    "window": {
+      "width": 360,
+      "height": 674
+    },
+    "screen": {
+      "width": 360,
+      "height": 800
+    },
+    "safe_area": {
+      "top": 24,
+      "left": 0,
+      "right": 360,
+      "bottom": 800,
+      "width": 360,
+      "height": 776
+    },
+    "font_size_setting": 16,
+    "font_size_scale_factor": 1.0,
+    "platform": "devtools"
+  },
+  "pages": [
+    {
+      "page": "首页",
+      "slug": "home",
+      "path": "pages/home/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是 tabBar 栈底页（stack_depth=1），系统返回键直接退出小程序，无返回目标",
+          "stack_depth": 1
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：低配真机滑动 12 秒采样，fps=58，dropped_frames=12",
+          "fps": 58,
+          "frames": 696,
+          "sample_ms": 12000,
+          "dropped_frames": 12,
+          "perf_screenshot": "sam-home-性能.png"
+        }
+      },
+      "screenshot": "sam-home-整页.png"
+    },
+    {
+      "page": "资源大厅",
+      "slug": "resources",
+      "path": "pages/resources/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是 tabBar 栈底页（stack_depth=1），系统返回键直接退出小程序，无返回目标",
+          "stack_depth": 1
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-resources-整页.png"
+    },
+    {
+      "page": "资源地图",
+      "slug": "map",
+      "path": "pages/map/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机地图瓦片加载完成，渲染尺寸=351x240，标记点可见"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-map-整页.png"
+    },
+    {
+      "page": "发布供需",
+      "slug": "publish",
+      "path": "pages/publish/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-publish-整页.png"
+    },
+    {
+      "page": "活动瀑布流",
+      "slug": "events",
+      "path": "pages/events/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：低配真机滑动 12 秒采样，fps=58，dropped_frames=12",
+          "fps": 58,
+          "frames": 696,
+          "sample_ms": 12000,
+          "dropped_frames": 12,
+          "perf_screenshot": "sam-events-性能.png"
+        }
+      },
+      "screenshot": "sam-events-整页.png"
+    },
+    {
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "path": "pages/event-detail/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机授权弹窗可唤起并选择允许，status=accept",
+          "template_id": "TMPL-DEMO-0001",
+          "status": "accept"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-event-detail-整页.png"
+    },
+    {
+      "page": "电子票",
+      "slug": "ticket",
+      "path": "pages/ticket/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机摄像头扫码成功，raw_result=CHK-DEMO-0001，签到状态已写入",
+          "raw_result": "CHK-DEMO-0001",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-ticket-整页.png"
+    },
+    {
+      "page": "会员动态",
+      "slug": "feed",
+      "path": "pages/feed/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-feed-整页.png"
+    },
+    {
+      "page": "学院",
+      "slug": "academy",
+      "path": "pages/academy/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-academy-整页.png"
+    },
+    {
+      "page": "我的",
+      "slug": "mine",
+      "path": "pages/mine/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是 tabBar 栈底页（stack_depth=1），系统返回键直接退出小程序，无返回目标",
+          "stack_depth": 1
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-mine-整页.png"
+    },
+    {
+      "page": "认证",
+      "slug": "verify",
+      "path": "pages/verify/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机选图并压缩成功，original_bytes=2048000，compressed_bytes=512000",
+          "original_bytes": 2048000,
+          "compressed_bytes": 512000
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-verify-整页.png"
+    },
+    {
+      "page": "管家对话",
+      "slug": "steward",
+      "path": "pages/steward/index",
+      "checks": {
+        "safe_area": {
+          "result": "na",
+          "detail": "本页 safeArea 数据由系统统一给出，本单不做单独判定",
+          "insets": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机点击输入框弹出系统键盘，高度=336，输入框 bottom=180，未被遮挡",
+          "input_rect": {
+            "top": 120,
+            "bottom": 180,
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 60
+          },
+          "has_input": true,
+          "keyboard_height": 336
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用下拉刷新，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现转发卡片，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：系统字体最大档与标准档分别实测，文字未溢出未截断；导出时 fontSizeSetting=16",
+          "font_size": 16
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机按系统返回键回到上一页，stack_depth=2，无白屏无卡死",
+          "stack_depth": 2
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "模拟器验证（mock 注入）：真机开启全面屏手势后侧滑返回与页面滚动无冲突"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-steward-整页.png"
+    }
+  ]
+}

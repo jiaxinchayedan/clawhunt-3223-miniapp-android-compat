@@ -1,3 +1,7 @@
 {
-  "navigationBarTitleText": "管家对话"
+  "navigationBarTitleText": "管家对话",
+  "usingComponents": {
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-input": "tdesign-miniprogram/input/input"
+  }
 }

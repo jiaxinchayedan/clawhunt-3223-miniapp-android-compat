@@ -1,8 +1,8 @@
 {
   "schema": "clawhunt-compat-contract/1",
   "order_id": 3223,
-  "status": "待客户确认",
-  "note": "pages 直接取工单【本单范围】逐字列出的 12 个中文页名；page_map 仅为被测小程序工程的技术路由标识。",
+  "status": "等待真机采集",
+  "note": "pages 逐字取工单【本单范围】列出的 12 个中文页名；page_map / page_slug 为被测小程序的技术路由标识。",
   "result_enum": [
     "通过",
     "问题",
@@ -20,8 +20,7 @@
     "未采集"
   ],
   "source_enum": [
-    "automator 实测（微信开发者工具模拟器）",
-    "未采集"
+    "真机实测（<机型>，微信 <版本>）"
   ],
   "vendor_enum": [
     "xiaomi",
@@ -74,31 +73,38 @@
   "checks": [
     {
       "key": "font_scale",
-      "name": "字体缩放"
+      "name": "字体缩放",
+      "source_key": "font_scale"
     },
     {
       "key": "gesture_conflict",
-      "name": "全面屏手势冲突"
+      "name": "全面屏手势冲突",
+      "source_key": "fullscreen_gesture"
     },
     {
       "key": "back_behavior",
-      "name": "返回键行为"
+      "name": "返回键行为",
+      "source_key": "back_behavior"
     },
     {
       "key": "map_load",
-      "name": "地图加载"
+      "name": "地图加载",
+      "source_key": "map_load"
     },
     {
       "key": "image_upload",
-      "name": "图片上传与压缩"
+      "name": "图片上传与压缩",
+      "source_key": "upload"
     },
     {
       "key": "scan_checkin",
-      "name": "扫码签到"
+      "name": "扫码签到",
+      "source_key": "scan_code"
     },
     {
       "key": "subscribe_msg",
-      "name": "订阅消息授权弹窗"
+      "name": "订阅消息授权弹窗",
+      "source_key": "subscribe_msg"
     }
   ],
   "input_pages": [
@@ -112,7 +118,6 @@
   ],
   "scan_page": "电子票",
   "app_root": "fixtures/mini_app",
-  "stub_app_root": "harness/stub_mini_app",
   "expected_rows": 48,
   "expected_devices": 4,
   "matrix_csv": "matrix/android_compat_matrix.csv",
@@ -122,19 +127,21 @@
   "fluency": "matrix/fluency.json",
   "redact_list": "matrix/redact_list.json",
   "devices_file": "matrix/devices.json",
+  "ingest_config": "harness/ingest_config.json",
   "page_result_map": {
     "pass": "通过",
     "fail": "问题",
-    "na": "n/a"
+    "na": "n/a",
+    "pending": "pending"
   },
   "page_check_keys": {
     "字体缩放": "font_scale",
+    "全面屏手势冲突": "fullscreen_gesture",
     "返回键行为": "back_behavior",
-    "地图加载": "map_gesture（替代判据，见 harness/config.json 的 substitution_note）",
+    "地图加载": "map_load",
+    "图片上传与压缩": "upload",
     "扫码签到": "scan_code",
-    "订阅消息授权弹窗": "subscribe_msg",
-    "全面屏手势冲突": null,
-    "图片上传与压缩": null
+    "订阅消息授权弹窗": "subscribe_msg"
   },
-  "interface_note": "被测工程 fixtures/mini_app 每页实现 runChecks()，返回 {page, slug, checks:{<key>:{result, detail, ...}}}，result 取值 pass/fail/na；harness 按 page_result_map 归一到本契约的 result_enum。「全面屏手势冲突」与「图片上传与压缩」被测工程未实现，矩阵中记 n/a 并写明原因，需真机人工验证。页面未提供的 phenomenon/steps/expected/actual/severity 由 harness 模板补全并在问题条目中标注「待人工确认」。"
+  "interface_note": "被测小程序每页在真机上点「兼容自检」后导出 JSON（schema=clawhunt-compat-device-export/1），每页 13 个检查项，result 取值 pass/fail/na/pending；pending 表示该项在本页适用但真机上还没操作，交付前必须清零。na 只允许用于本页确实没有该能力的地方，并在 detail 写明原因。地图加载直接取导出 JSON 的 map_load（不再用 map_gesture 替代）。"
 }

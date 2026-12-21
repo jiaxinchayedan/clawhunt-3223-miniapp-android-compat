@@ -1,0 +1,170 @@
+CMP DEVICE platform=android model=PDNM00 brand=OPPO system=Android 12 wechat=8.0.57 sdk=3.8.12 dpr=3.0 win=360.0x662.0 label=ov order=3223
+CMP ROM 'PDNM00_11_F.12 / Q.10444b4-1-2'
+CMP LOW_END False
+CMP PAGE home path=/pages/home/index
+CMP WEBVIEW candidates=[(236, 1985, 'android.webkit.WebView')] capsule_bottom=236
+CMP TAP input:home (540, 973)
+CMP KEYBOARD home shown=True height=215 max=215
+CMP SHOT ov-home-键盘-01.png
+CMP SHOT_HQ ov-home-键盘-01-hq.jpg
+CMP PULLDOWN home ok=True count=1
+CMP GESTURE home ok=True count=10
+CMP TAP selfcheck (540, 1226)
+CMP SELFCHECK home ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "pass", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "na", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "pass"}
+CMP SHOT ov-home-整页.png
+CMP SHOT_HQ ov-home-整页-hq.jpg
+CMP PAGE resources path=/pages/resources/index
+CMP TAP input:resources (540, 433)
+CMP KEYBOARD resources shown=True height=215 max=215
+CMP SHOT ov-resources-键盘-01.png
+CMP SHOT_HQ ov-resources-键盘-01-hq.jpg
+CMP GESTURE resources ok=True count=8
+CMP TAP selfcheck (540, 1340)
+CMP SELFCHECK resources ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "na", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-resources-整页.png
+CMP SHOT_HQ ov-resources-整页-hq.jpg
+CMP PAGE map path=/pages/map/index
+CMP MAP load ok=True count=2
+CMP MAP gesture=1 update=1 zoom=n/a
+CMP GESTURE map ok=True count=10
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK map ok=True {"safe_area": "pass", "keyboard": "na", "pull_down": "na", "map_gesture": "pass", "map_load": "pass", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-map-整页.png
+CMP SHOT_HQ ov-map-整页-hq.jpg
+CMP BACK map returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:20:18 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:20:18"}
+CMP PAGE publish path=/pages/publish/index
+CMP TAP input:publish (654, 989)
+CMP KEYBOARD publish shown=True height=311 max=311
+CMP SHOT ov-publish-键盘-01.png
+CMP SHOT_HQ ov-publish-键盘-01-hq.jpg
+CMP GESTURE publish ok=True count=12
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK publish ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-publish-整页.png
+CMP SHOT_HQ ov-publish-整页-hq.jpg
+CMP BACK publish returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:21:59 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:21:59"}
+CMP PAGE events path=/pages/events/index
+CMP PULLDOWN events ok=True count=1
+CMP GESTURE events ok=True count=10
+CMP TAP selfcheck (540, 1358)
+CMP SELFCHECK events ok=True {"safe_area": "pass", "keyboard": "na", "pull_down": "pass", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "pass"}
+CMP SHOT ov-events-整页.png
+CMP SHOT_HQ ov-events-整页-hq.jpg
+CMP BACK events returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:22:30 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:22:30"}
+CMP PAGE event-detail path=/pages/event-detail/index
+CMP TAP input:event-detail (540, 1365)
+CMP KEYBOARD event-detail shown=True height=215 max=263
+CMP SHOT ov-event-detail-键盘-01.png
+CMP SHOT_HQ ov-event-detail-键盘-01-hq.jpg
+CMP TAP share:event-detail (342, 1260)
+CMP SHARE event-detail button invoked=False
+CMP SHOT ov-event-detail-分享菜单.png
+CMP SHOT_HQ ov-event-detail-分享菜单-hq.jpg
+CMP SHARE event-detail menu clicked=True
+CMP SHOT ov-event-detail-分享-01.png
+CMP SHOT_HQ ov-event-detail-分享-01-hq.jpg
+CMP SHARE modal '请确保对方已绑定' -> 确定
+CMP SHARE event-detail picker opened invoked=True
+CMP SHARE event-detail invoked=True sent=False payload={'title': '【会员活动】春季产业对接会 报名开启', 'path': '/pages/event-detail/index?id=e1', 'imageUrl': '/assets/share-event.png'}
+CMP TAP subscribe (342, 997)
+CMP SHOT ov-event-detail-订阅-01.png
+CMP SHOT_HQ ov-event-detail-订阅-01-hq.jpg
+CMP SUBSCRIBE event-detail ok=True record={'ok': True, 'status': 'accept', 'errMsg': '', 'tmplId': 'YQk-xHo_id1K_jaUwV9mw9qnzLJNp0yaSInTyIXmDLE', 'at': '17:25:32'}
+CMP GESTURE event-detail ok=True count=9
+CMP TAP selfcheck (540, 1473)
+CMP SELFCHECK event-detail ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "pass", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "pass", "fluency": "na"}
+CMP SHOT ov-event-detail-整页.png
+CMP SHOT_HQ ov-event-detail-整页-hq.jpg
+CMP BACK event-detail returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:25:45 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:25:45"}
+CMP PAGE ticket path=/pages/ticket/index
+CMP TAP share:ticket (342, 1822)
+CMP SHARE ticket button invoked=False
+CMP SHOT ov-ticket-分享菜单.png
+CMP SHOT_HQ ov-ticket-分享菜单-hq.jpg
+CMP SHARE ticket menu clicked=True
+CMP SHOT ov-ticket-分享-01.png
+CMP SHOT_HQ ov-ticket-分享-01-hq.jpg
+CMP SHARE ticket picker opened invoked=True
+CMP SHARE ticket invoked=True sent=False payload={'title': '【电子票】春季产业对接会', 'path': '/pages/ticket/index?id=e1', 'imageUrl': '/assets/share-ticket.png'}
+CMP TAP saveqr (342, 1559)
+CMP SCAN qr_saved=签到码已存入系统相册
+CMP TAP scan (342, 1469)
+CMP SHOT ov-ticket-扫码-01.png
+CMP SHOT_HQ ov-ticket-扫码-01-hq.jpg
+CMP SCAN album icon click (313, 732)
+CMP PICK nodes=101 candidates=[('android.widget.TextView', 58, 278, 152, 189), ('android.widget.RelativeLayout', 90, 80, 88, 89), ('android.widget.ImageView', 90, 80, 88, 88), ('android.widget.ImageView', 90, 80, 88, 88), ('android.widget.RelativeLayout', 181, 80, 89, 89), ('android.widget.ImageView', 181, 80, 89, 89), ('android.widget.ImageView', 181, 80, 89, 89), ('android.widget.RelativeLayout', 270, 80, 88, 89), ('android.widget.ImageView', 270, 80, 88, 88), ('android.widget.ImageView', 270, 80, 88, 88), ('android.widget.RelativeLayout', 90, 170, 88, 89), ('android.widget.ImageView', 90, 170, 88, 88)]
+CMP PICK click (135, 124)
+CMP SCAN ticket album_opened=True picked=True ok=True record={'ok': True, 'rawData': 'Q0hLLUUxLTIwMjY=', 'errMsg': '', 'at': '17:26:53'}
+CMP GESTURE ticket ok=True count=8
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK ticket ok=True {"safe_area": "pass", "keyboard": "na", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "pass", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "pass", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-ticket-整页.png
+CMP SHOT_HQ ov-ticket-整页-hq.jpg
+CMP BACK ticket returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:27:16 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:27:16"}
+CMP PAGE feed path=/pages/feed/index
+CMP TAP input:feed (540, 1229)
+CMP KEYBOARD feed shown=True height=215 max=215
+CMP SHOT ov-feed-键盘-01.png
+CMP SHOT_HQ ov-feed-键盘-01-hq.jpg
+CMP PULLDOWN feed ok=True count=1
+CMP TAP share:feed (342, 1260)
+CMP SHARE feed button invoked=False
+CMP SHOT ov-feed-分享菜单.png
+CMP SHOT_HQ ov-feed-分享菜单-hq.jpg
+CMP SHARE feed menu clicked=True
+CMP SHOT ov-feed-分享-01.png
+CMP SHOT_HQ ov-feed-分享-01-hq.jpg
+CMP SHARE feed picker opened invoked=True
+CMP SHARE feed invoked=True sent=False payload={'title': '【会员动态】禾木科技 的最新分享', 'path': '/pages/feed/index', 'imageUrl': '/assets/share-event.png'}
+CMP GESTURE feed ok=True count=9
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK feed ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "pass", "map_gesture": "na", "map_load": "na", "share_card": "pass", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-feed-整页.png
+CMP SHOT_HQ ov-feed-整页-hq.jpg
+CMP BACK feed returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:29:31 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:29:31"}
+CMP PAGE academy path=/pages/academy/index
+CMP GESTURE academy ok=True count=8
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK academy ok=True {"safe_area": "pass", "keyboard": "na", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-academy-整页.png
+CMP SHOT_HQ ov-academy-整页-hq.jpg
+CMP BACK academy returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:29:50 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:29:50"}
+CMP PAGE mine path=/pages/mine/index
+CMP GESTURE mine ok=True count=9
+CMP TAP selfcheck (540, 1340)
+CMP SELFCHECK mine ok=True {"safe_area": "pass", "keyboard": "na", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "na", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-mine-整页.png
+CMP SHOT_HQ ov-mine-整页-hq.jpg
+CMP PAGE verify path=/pages/verify/index
+CMP TAP input:verify (654, 456)
+CMP KEYBOARD verify shown=True height=215 max=215
+CMP SHOT ov-verify-键盘-01.png
+CMP SHOT_HQ ov-verify-键盘-01-hq.jpg
+CMP TAP savesample (540, 1762)
+CMP UPLOAD sample_saved=示例图已存入系统相册
+CMP TAP upload (540, 1651)
+CMP SHOT ov-verify-上传-01.png
+CMP SHOT_HQ ov-verify-上传-01-hq.jpg
+CMP UPLOAD album entry '从相册选择'
+CMP PICK nodes=122 candidates=[('android.widget.CheckBox', 186, 253, 65, 65), ('android.widget.RelativeLayout', 90, 79, 88, 89), ('android.widget.ImageView', 90, 79, 88, 88), ('android.widget.ImageView', 90, 79, 88, 88), ('android.widget.RelativeLayout', 181, 79, 89, 89), ('android.widget.ImageView', 181, 79, 89, 89), ('android.widget.ImageView', 181, 79, 89, 89), ('android.widget.RelativeLayout', 270, 79, 88, 89), ('android.widget.ImageView', 270, 79, 88, 88), ('android.widget.ImageView', 270, 79, 88, 88), ('android.widget.CheckBox', 186, 525, 65, 65), ('android.widget.RelativeLayout', 90, 169, 88, 89)]
+CMP PICK click (135, 123)
+CMP UPLOAD verify picked=True ok=True record={'ok': True, 'originalBytes': 2491, 'compressedBytes': 2774, 'errMsg': '', 'at': '17:33:25'}
+CMP GESTURE verify ok=True count=9
+CMP TAP selfcheck (540, 1472)
+CMP SELFCHECK verify ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "pass", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-verify-整页.png
+CMP SHOT_HQ ov-verify-整页-hq.jpg
+CMP BACK verify returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:33:38 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:33:38"}
+CMP PAGE steward path=/pages/steward/index
+CMP TAP input:steward (540, 1302)
+CMP KEYBOARD steward shown=True height=215 max=215
+CMP SHOT ov-steward-键盘-01.png
+CMP SHOT_HQ ov-steward-键盘-01-hq.jpg
+CMP GESTURE steward ok=True count=10
+CMP TAP selfcheck (540, 1473)
+CMP SELFCHECK steward ok=True {"safe_area": "pass", "keyboard": "pass", "pull_down": "na", "map_gesture": "na", "map_load": "na", "share_card": "na", "font_scale": "pending", "back_behavior": "pending", "fullscreen_gesture": "pass", "upload": "na", "scan_code": "na", "subscribe_msg": "na", "fluency": "na"}
+CMP SHOT ov-steward-整页.png
+CMP SHOT_HQ ov-steward-整页-hq.jpg
+CMP BACK steward returned_home=True result={"result":"pass","detail":"已实际按下系统返回键：本页 onUnload 于 17:34:11 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出","stack_depth":2,"pressed":true,"pressed_at":"17:34:11"}
+CMP FONT baseline {"fontSizeSetting": 16, "fontSizeScaleFactor": null}
+CMP FONT change start enlarge=True

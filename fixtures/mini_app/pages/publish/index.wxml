@@ -1,25 +1,41 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="发布供需" data-page-slug="publish">
   <view class="card">
     <view class="card-title">发布供需</view>
-    <view class="label">标题</view>
-    <input id="pub-title" class="field" type="text" placeholder="一句话说明需求" value="{{title}}" bindinput="onTitle" maxlength="40" />
-    <view class="label">需求类型</view>
-    <picker mode="selector" range="{{types}}" value="{{typeIndex}}" bindchange="onType">
-      <view class="field picker">{{types[typeIndex]}}</view>
-    </picker>
-    <view class="label">详细描述</view>
-    <textarea id="pub-desc" class="field textarea" focus="{{descFocus}}" placeholder="补充背景、预算与期望时间" value="{{desc}}" bindinput="onDesc" maxlength="300" auto-height="false" />
-    <view class="label">预算（分）</view>
-    <input id="pub-budget" class="field" type="number" placeholder="例如 3000" value="{{budget}}" bindinput="onBudget" />
-    <view class="row" style="margin-top:24rpx;">
-      <view class="btn" bindtap="onSubmit">提交</view>
-      <view class="btn ghost" bindtap="onReset">清空</view>
+    <t-form id="pub-form" data="{{formData}}" rules="{{rules}}" label-width="160rpx" bind:submit="onFormSubmit">
+      <t-form-item label="标题" name="title">
+        <view id="pub-title" class="input-anchor">
+          <t-input value="{{formData.title}}" placeholder="一句话说明需求" maxlength="40" bind:change="onTitle" />
+        </view>
+      </t-form-item>
+      <t-form-item label="需求类型" name="type">
+        <picker mode="selector" range="{{types}}" value="{{typeIndex}}" bindchange="onType">
+          <view class="picker-value">{{types[typeIndex]}}</view>
+        </picker>
+      </t-form-item>
+      <t-form-item label="详细描述" name="desc">
+        <view id="pub-desc" class="input-anchor">
+          <t-textarea value="{{formData.desc}}" placeholder="补充背景、预算与期望时间" maxlength="300" bind:change="onDesc" />
+        </view>
+      </t-form-item>
+      <t-form-item label="预算（分）" name="budget">
+        <view id="pub-budget" class="input-anchor">
+          <t-input value="{{formData.budget}}" type="number" placeholder="例如 3000" bind:change="onBudget" />
+        </view>
+      </t-form-item>
+    </t-form>
+    <view class="row page-actions">
+      <t-button theme="primary" size="small" bind:tap="submitForm">提交</t-button>
+      <t-button theme="light" size="small" bind:tap="resetForm">清空</t-button>
     </view>
     <view class="muted" wx:if="{{submitted}}">已提交（本地 mock）：{{submittedAt}}</view>
-  </view>
-
-  <view class="card">
-    <view class="card-title">键盘状态</view>
     <view class="muted">wx.onKeyboardHeightChange 上报高度：{{keyboardHeight}}px</view>
   </view>
+
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+  </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

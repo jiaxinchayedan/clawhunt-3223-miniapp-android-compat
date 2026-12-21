@@ -1,920 +1,1099 @@
 {
   "schema": "clawhunt-compat-manifest/1",
-  "generated_at": "2026-12-13 13:46:52",
-  "note": "status=collected 表示文件真实存在；status=missing 表示未产出并附原因。截图尺寸为 CSS 像素。",
+  "generated_at": "2026-12-21 21:02:19",
+  "note": "status=collected 表示文件真实存在于 screenshots/（由 raw/screenshots/ 复制）；status=missing 表示未提供并附原因。截图均为真机截图。",
   "baseline": [
     {
       "file": "mi-home-整页.png",
+      "expected_file": "mi-home-整页.png",
       "label": "mi",
       "page": "首页",
       "slug": "home",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        654
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-resources-整页.png",
+      "expected_file": "mi-resources-整页.png",
       "label": "mi",
       "page": "资源大厅",
       "slug": "resources",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        654
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-map-整页.png",
+      "expected_file": "mi-map-整页.png",
       "label": "mi",
       "page": "资源地图",
       "slug": "map",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-publish-整页.png",
+      "expected_file": "mi-publish-整页.png",
       "label": "mi",
       "page": "发布供需",
       "slug": "publish",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-events-整页.png",
+      "expected_file": "mi-events-整页.png",
       "label": "mi",
       "page": "活动瀑布流",
       "slug": "events",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-event-detail-整页.png",
+      "expected_file": "mi-event-detail-整页.png",
       "label": "mi",
       "page": "活动详情与报名",
       "slug": "event-detail",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-ticket-整页.png",
+      "expected_file": "mi-ticket-整页.png",
       "label": "mi",
       "page": "电子票",
       "slug": "ticket",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-feed-整页.png",
+      "expected_file": "mi-feed-整页.png",
       "label": "mi",
       "page": "会员动态",
       "slug": "feed",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-academy-整页.png",
+      "expected_file": "mi-academy-整页.png",
       "label": "mi",
       "page": "学院",
       "slug": "academy",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-mine-整页.png",
+      "expected_file": "mi-mine-整页.png",
       "label": "mi",
       "page": "我的",
       "slug": "mine",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        654
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-verify-整页.png",
+      "expected_file": "mi-verify-整页.png",
       "label": "mi",
       "page": "认证",
       "slug": "verify",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "mi-steward-整页.png",
+      "expected_file": "mi-steward-整页.png",
       "label": "mi",
       "page": "管家对话",
       "slug": "steward",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2400,
       "window": [
-        360,
-        708
+        393,
+        728
       ],
       "screen": [
-        360,
-        780
-      ]
+        393,
+        857
+      ],
+      "pixel_ratio": 2.75,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-home-整页.png",
+      "expected_file": "hw-home-整页.png",
       "label": "hw",
       "page": "首页",
       "slug": "home",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        654
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-resources-整页.png",
+      "expected_file": "hw-resources-整页.png",
       "label": "hw",
       "page": "资源大厅",
       "slug": "resources",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        654
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-map-整页.png",
+      "expected_file": "hw-map-整页.png",
       "label": "hw",
       "page": "资源地图",
       "slug": "map",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-publish-整页.png",
+      "expected_file": "hw-publish-整页.png",
       "label": "hw",
       "page": "发布供需",
       "slug": "publish",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-events-整页.png",
+      "expected_file": "hw-events-整页.png",
       "label": "hw",
       "page": "活动瀑布流",
       "slug": "events",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-event-detail-整页.png",
+      "expected_file": "hw-event-detail-整页.png",
       "label": "hw",
       "page": "活动详情与报名",
       "slug": "event-detail",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-ticket-整页.png",
+      "expected_file": "hw-ticket-整页.png",
       "label": "hw",
       "page": "电子票",
       "slug": "ticket",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-feed-整页.png",
+      "expected_file": "hw-feed-整页.png",
       "label": "hw",
       "page": "会员动态",
       "slug": "feed",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-academy-整页.png",
+      "expected_file": "hw-academy-整页.png",
       "label": "hw",
       "page": "学院",
       "slug": "academy",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-mine-整页.png",
+      "expected_file": "hw-mine-整页.png",
       "label": "hw",
       "page": "我的",
       "slug": "mine",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        654
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-verify-整页.png",
+      "expected_file": "hw-verify-整页.png",
       "label": "hw",
       "page": "认证",
       "slug": "verify",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "hw-steward-整页.png",
+      "expected_file": "hw-steward-整页.png",
       "label": "hw",
       "page": "管家对话",
       "slug": "steward",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 780,
+      "width": 1080,
+      "height": 2340,
       "window": [
         360,
-        708
+        604
       ],
       "screen": [
         360,
-        780
-      ]
+        738
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-home-整页.png",
+      "expected_file": "ov-home-整页.png",
       "label": "ov",
       "page": "首页",
       "slug": "home",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        674
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-resources-整页.png",
+      "expected_file": "ov-resources-整页.png",
       "label": "ov",
       "page": "资源大厅",
       "slug": "resources",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        674
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-map-整页.png",
+      "expected_file": "ov-map-整页.png",
       "label": "ov",
       "page": "资源地图",
       "slug": "map",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-publish-整页.png",
+      "expected_file": "ov-publish-整页.png",
       "label": "ov",
       "page": "发布供需",
       "slug": "publish",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-events-整页.png",
+      "expected_file": "ov-events-整页.png",
       "label": "ov",
       "page": "活动瀑布流",
       "slug": "events",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-event-detail-整页.png",
+      "expected_file": "ov-event-detail-整页.png",
       "label": "ov",
       "page": "活动详情与报名",
       "slug": "event-detail",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-ticket-整页.png",
+      "expected_file": "ov-ticket-整页.png",
       "label": "ov",
       "page": "电子票",
       "slug": "ticket",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-feed-整页.png",
+      "expected_file": "ov-feed-整页.png",
       "label": "ov",
       "page": "会员动态",
       "slug": "feed",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-academy-整页.png",
+      "expected_file": "ov-academy-整页.png",
       "label": "ov",
       "page": "学院",
       "slug": "academy",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-mine-整页.png",
+      "expected_file": "ov-mine-整页.png",
       "label": "ov",
       "page": "我的",
       "slug": "mine",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        674
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-verify-整页.png",
+      "expected_file": "ov-verify-整页.png",
       "label": "ov",
       "page": "认证",
       "slug": "verify",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "ov-steward-整页.png",
+      "expected_file": "ov-steward-整页.png",
       "label": "ov",
       "page": "管家对话",
       "slug": "steward",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 1080,
+      "height": 2400,
       "window": [
         360,
-        728
+        662
       ],
       "screen": [
         360,
-        800
-      ]
+        662
+      ],
+      "pixel_ratio": 3,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-home-整页.png",
+      "expected_file": "sam-home-整页.png",
       "label": "sam",
       "page": "首页",
       "slug": "home",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        674
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-resources-整页.png",
+      "expected_file": "sam-resources-整页.png",
       "label": "sam",
       "page": "资源大厅",
       "slug": "resources",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        674
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-map-整页.png",
+      "expected_file": "sam-map-整页.png",
       "label": "sam",
       "page": "资源地图",
       "slug": "map",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-publish-整页.png",
+      "expected_file": "sam-publish-整页.png",
       "label": "sam",
       "page": "发布供需",
       "slug": "publish",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-events-整页.png",
+      "expected_file": "sam-events-整页.png",
       "label": "sam",
       "page": "活动瀑布流",
       "slug": "events",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-event-detail-整页.png",
+      "expected_file": "sam-event-detail-整页.png",
       "label": "sam",
       "page": "活动详情与报名",
       "slug": "event-detail",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-ticket-整页.png",
+      "expected_file": "sam-ticket-整页.png",
       "label": "sam",
       "page": "电子票",
       "slug": "ticket",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-feed-整页.png",
+      "expected_file": "sam-feed-整页.png",
       "label": "sam",
       "page": "会员动态",
       "slug": "feed",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-academy-整页.png",
+      "expected_file": "sam-academy-整页.png",
       "label": "sam",
       "page": "学院",
       "slug": "academy",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-mine-整页.png",
+      "expected_file": "sam-mine-整页.png",
       "label": "sam",
       "page": "我的",
       "slug": "mine",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        674
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-verify-整页.png",
+      "expected_file": "sam-verify-整页.png",
       "label": "sam",
       "page": "认证",
       "slug": "verify",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     },
     {
       "file": "sam-steward-整页.png",
+      "expected_file": "sam-steward-整页.png",
       "label": "sam",
       "page": "管家对话",
       "slug": "steward",
       "kind": "整页",
       "status": "collected",
       "reason": "",
-      "width": 360,
-      "height": 800,
+      "width": 720,
+      "height": 1600,
       "window": [
-        360,
-        728
+        384,
+        714
       ],
       "screen": [
-        360,
-        800
-      ]
+        384,
+        854
+      ],
+      "pixel_ratio": 1.875,
+      "source": "真机截图（raw/screenshots）"
     }
   ],
-  "problem": []
+  "problem": [
+    {
+      "file": "sam-ticket-扫码-02a-第三轮.png",
+      "label": "sam",
+      "page": "电子票",
+      "slug": "ticket",
+      "check": "扫码签到",
+      "kind": "问题",
+      "status": "collected",
+      "reason": "",
+      "width": 720,
+      "height": 1600,
+      "issue_id": "AND-001",
+      "source": "真机截图（raw/screenshots）"
+    }
+  ],
+  "perf": [
+    {
+      "file": "sam-home-性能.png",
+      "label": "sam",
+      "page": "首页",
+      "kind": "性能",
+      "status": "collected",
+      "reason": "",
+      "source": "真机截图（raw/screenshots）"
+    },
+    {
+      "file": "sam-events-性能.png",
+      "label": "sam",
+      "page": "活动瀑布流",
+      "kind": "性能",
+      "status": "collected",
+      "reason": "",
+      "source": "真机截图（raw/screenshots）"
+    }
+  ]
 }

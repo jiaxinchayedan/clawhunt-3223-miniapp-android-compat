@@ -1,13 +1,16 @@
 # -*- coding: utf-8 -*-
-"""pytest 公共夹具：读取配置、矩阵、问题清单、截图清单。"""
-import csv
+"""pytest 公共夹具：读取 ingest 配置、矩阵、问题清单、截图清单、原始导出。"""
 import json
 import pathlib
-import re
+import sys
 
 import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parent
+if str(ROOT / "tests") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tests"))
+
+from validators import load_matrix_rows, parse_issues  # noqa: E402
 
 
 def _json(rel):
@@ -21,7 +24,7 @@ def repo_root():
 
 @pytest.fixture(scope="session")
 def cfg():
-    return _json("harness/config.json")
+    return _json("harness/ingest_config.json")
 
 
 @pytest.fixture(scope="session")
@@ -30,77 +33,55 @@ def contract():
 
 
 @pytest.fixture(scope="session")
-def devices():
-    return _json("matrix/devices.json")
+def devices(cfg):
+    path = ROOT / cfg["devices_file"]
+    assert path.exists(), "devices.json 不存在：%s（先跑 python harness/ingest_device.py）" % path
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="session")
-def redact_words():
-    return _json("matrix/redact_list.json")["words"]
+def redact_words(contract):
+    return _json(contract["redact_list"])["words"]
 
 
 @pytest.fixture(scope="session")
-def matrix_rows(contract):
-    path = ROOT / contract["matrix_csv"]
-    assert path.exists(), "矩阵 CSV 不存在：%s（先跑 harness/generate.py）" % path
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
+def matrix_rows(cfg):
+    rows = load_matrix_rows(ROOT, cfg)
+    assert rows is not None, "矩阵 CSV 不存在：%s（先跑 python harness/ingest_device.py）" % cfg["matrix_csv"]
+    return rows
 
 
 @pytest.fixture(scope="session")
-def manifest(contract):
-    path = ROOT / contract["manifest"]
-    assert path.exists(), "截图清单不存在：%s（先跑 harness/generate.py）" % path
-    return _json(contract["manifest"])
-
-
-ISSUE_HEAD = re.compile(r"^##\s+([A-Z]+-\d{3})\s+·\s+(.+?)\s+·\s+(.+?)\s+·\s+(.+?)\s*$")
-FIELD = re.compile(r"^-\s*([^：:]+)[：:]\s*(.*)$")
-STEP = re.compile(r"^\s{2,}(\d+)\.\s+(.*)$")
-
-
-def parse_issues(text):
-    """把 issues.md 解析成 [{id, fields:{...}, steps:[...]}]。"""
-    issues = []
-    cur = None
-    in_steps = False
-    for line in text.splitlines():
-        m = ISSUE_HEAD.match(line)
-        if m:
-            cur = {"id": m.group(1), "device_name": m.group(2), "page": m.group(3),
-                   "check": m.group(4), "fields": {}, "steps": []}
-            issues.append(cur)
-            in_steps = False
-            continue
-        if cur is None:
-            continue
-        s = STEP.match(line)
-        if s and in_steps:
-            cur["steps"].append(s.group(2).strip())
-            continue
-        f = FIELD.match(line)
-        if f:
-            key = f.group(1).strip()
-            if key == "复现步骤":
-                in_steps = True
-                continue
-            in_steps = False
-            cur["fields"][key] = f.group(2).strip()
-    return issues
+def manifest(cfg):
+    path = ROOT / cfg["manifest"]
+    assert path.exists(), "截图清单不存在：%s（先跑 python harness/ingest_device.py）" % path
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="session")
-def issues(contract):
-    path = ROOT / contract["issues_md"]
-    assert path.exists(), "问题清单不存在：%s（先跑 harness/generate.py）" % path
+def issues(cfg):
+    path = ROOT / cfg["issues_md"]
+    assert path.exists(), "问题清单不存在：%s（先跑 python harness/ingest_device.py）" % path
     return parse_issues(path.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="session")
-def issues_text(contract):
-    return (ROOT / contract["issues_md"]).read_text(encoding="utf-8")
+def issues_text(cfg):
+    path = ROOT / cfg["issues_md"]
+    return path.read_text(encoding="utf-8") if path.exists() else ""
 
 
 @pytest.fixture(scope="session")
-def matrix_text(contract):
-    return (ROOT / contract["matrix_csv"]).read_text(encoding="utf-8-sig")
+def matrix_text(cfg):
+    path = ROOT / cfg["matrix_csv"]
+    return path.read_text(encoding="utf-8-sig") if path.exists() else ""
+
+
+@pytest.fixture(scope="session")
+def fluency(cfg):
+    fcfg = cfg.get("fluency")
+    if not fcfg:
+        pytest.skip("本单没有低配机流畅度记录")
+    path = ROOT / fcfg["file"]
+    assert path.exists(), "fluency.json 不存在：%s（先跑 python harness/ingest_device.py）" % path
+    return json.loads(path.read_text(encoding="utf-8"))

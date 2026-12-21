@@ -1,24 +1,47 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="认证" data-page-slug="verify">
   <view class="card">
     <view class="card-title">企业认证</view>
-    <view class="label">企业名称</view>
-    <input id="vf-company" class="field" type="text" placeholder="虚构企业名称" value="{{company}}" bindinput="onCompany" />
-    <view class="label">统一社会信用代码（虚构）</view>
-    <input id="vf-code" class="field" type="text" placeholder="18 位代码" value="{{creditCode}}" bindinput="onCode" maxlength="18" />
-    <view class="label">联系人</view>
-    <input id="vf-contact" class="field" type="text" placeholder="联系人姓名（虚构）" value="{{contact}}" bindinput="onContact" />
-    <view class="label">补充说明</view>
-    <textarea id="vf-note" class="field textarea" focus="{{noteFocus}}" placeholder="认证用途说明" value="{{note}}" bindinput="onNote" />
-    <view class="row" style="margin-top:24rpx;">
-      <view class="btn" bindtap="onSubmit">提交认证</view>
-      <view class="btn ghost" bindtap="onUpload">上传执照（选图+压缩）</view>
+    <t-form id="vf-form" data="{{formData}}" rules="{{rules}}" label-width="160rpx" bind:submit="onFormSubmit">
+      <t-form-item label="企业名称" name="company">
+        <view id="vf-company" class="input-anchor">
+          <t-input value="{{formData.company}}" placeholder="虚构企业名称" bind:change="onCompany" />
+        </view>
+      </t-form-item>
+      <t-form-item label="联系人" name="contact">
+        <view id="vf-contact" class="input-anchor">
+          <t-input value="{{formData.contact}}" placeholder="联系人姓名（虚构）" bind:change="onContact" />
+        </view>
+      </t-form-item>
+      <t-form-item label="手机号" name="phone">
+        <view id="vf-phone" class="input-anchor">
+          <t-input value="{{formData.phone}}" type="number" placeholder="11 位手机号（虚构）" bind:change="onPhone" />
+        </view>
+      </t-form-item>
+      <t-form-item label="补充说明" name="note">
+        <view id="vf-note" class="input-anchor">
+          <t-textarea value="{{formData.note}}" placeholder="认证用途说明" bind:change="onNote" />
+        </view>
+      </t-form-item>
+    </t-form>
+    <view class="row page-actions">
+      <t-button theme="primary" size="small" bind:tap="submitForm">提交认证</t-button>
+      <t-button theme="light" size="small" bind:tap="onUpload">上传执照（选图 + 压缩）</t-button>
+      <t-button theme="light" size="small" bind:tap="onSaveSample">保存示例图到相册</t-button>
     </view>
     <view class="muted" wx:if="{{submitText}}">{{submitText}}</view>
     <view class="muted" wx:if="{{uploadText}}">{{uploadText}}</view>
-  </view>
-
-  <view class="card">
-    <view class="card-title">键盘状态</view>
+    <view class="muted" wx:if="{{sampleSavedText}}">{{sampleSavedText}}</view>
+    <view class="verify-preview" wx:if="{{previewPath}}">
+      <t-image src="{{previewPath}}" mode="aspectFit" width="240rpx" height="240rpx" />
+    </view>
     <view class="muted">wx.onKeyboardHeightChange 上报高度：{{keyboardHeight}}px</view>
   </view>
+
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+  </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

@@ -1,0 +1,1212 @@
+{
+  "schema": "clawhunt-compat-device-export/1",
+  "order_id": 3223,
+  "exported_at": "2026-12-21T17:29:17+08:00",
+  "device": {
+    "label": "sam",
+    "model": "SM-A045M",
+    "brand": "samsung",
+    "platform": "android",
+    "system": "Android 12",
+    "rom": "SP1A.210812.016.A045MUBS1AVJ1 / A045MUBS1AVJ1 / 40100",
+    "wechat_version": "8.0.57",
+    "sdk_version": "3.8.12",
+    "pixel_ratio": 1.875,
+    "window": {
+      "width": 384,
+      "height": 714
+    },
+    "screen": {
+      "width": 384,
+      "height": 854
+    },
+    "safe_area": {
+      "top": 24,
+      "left": 0,
+      "right": 384,
+      "bottom": 854,
+      "width": 384,
+      "height": 830
+    },
+    "font_size_setting": 16,
+    "font_size_scale_factor": 1.65,
+    "font_size_setting_at_export": 26
+  },
+  "pages": [
+    {
+      "page": "首页",
+      "slug": "home",
+      "path": "pages/home/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x735，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1572，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=463，输入框 bottom=-558，未被遮挡",
+          "input_rect": {
+            "top": -598.4000244140625,
+            "bottom": -558.4000205993652,
+            "left": 24.000001907348633,
+            "right": 360.00003242492676,
+            "width": 336.0000305175781,
+            "height": 40.000003814697266
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "pass",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true，onPullDownRefresh 已真实触发 1 次（最近一次 17:15:00），列表已重排",
+          "refresh_count": 1
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，本页没有可回退的上一页；返回键的回退行为在 9 个非 tabBar 页上实测",
+          "stack_depth": 1,
+          "pressed": false,
+          "pressed_at": ""
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 19 次且页面未被系统手势弹出；留痕文字 bottom=729 ≤ 底部安全区上沿 735（tabBar 页窗口在 tabBar 之上，页内底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "canvas 2d requestAnimationFrame 采样：fps=55，frames=553，采样时长=10014ms，估算丢帧=48（以 60fps 为基准），方式=canvas 2d requestAnimationFrame",
+          "fps": 55,
+          "frames": 553,
+          "sample_ms": 10014,
+          "dropped_frames": 48,
+          "perf_screenshot": "sam-home-性能.png"
+        }
+      },
+      "screenshot": "sam-home-整页.png"
+    },
+    {
+      "page": "资源大厅",
+      "slug": "resources",
+      "path": "pages/resources/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x735，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1136，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=463，输入框 bottom=-319，未被遮挡",
+          "input_rect": {
+            "top": -359.3333435058594,
+            "bottom": -319.3333396911621,
+            "left": 24.000001907348633,
+            "right": 360.00003242492676,
+            "width": 336.0000305175781,
+            "height": 40.000003814697266
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，本页没有可回退的上一页；返回键的回退行为在 9 个非 tabBar 页上实测",
+          "stack_depth": 1,
+          "pressed": false,
+          "pressed_at": ""
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 20 次且页面未被系统手势弹出；留痕文字 bottom=729 ≤ 底部安全区上沿 735（tabBar 页窗口在 tabBar 之上，页内底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-resources-整页.png"
+    },
+    {
+      "page": "资源地图",
+      "slug": "map",
+      "path": "pages/map/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1165，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "pass",
+          "detail": "bindregionchange 共 8 次，其中手势触发 2 次、接口触发 2 次，渲染尺寸=360x215；地图可缩放可拖动",
+          "region_change_count": 8
+        },
+        "map_load": {
+          "result": "pass",
+          "detail": "bindupdated 已触发 2 次，首次在页面渲染完成后 888ms，map 渲染尺寸=360x215；地图瓦片已渲染"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:16:25 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:16:25"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 19 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-map-整页.png"
+    },
+    {
+      "page": "发布供需",
+      "slug": "publish",
+      "path": "pages/publish/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=898，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=320，可视区底边=462，输入框 bottom=216，未被遮挡",
+          "input_rect": {
+            "top": 65.73333740234375,
+            "bottom": 215.7333526611328,
+            "left": 121.00000762939453,
+            "right": 344.0000228881836,
+            "width": 223.00001525878906,
+            "height": 150.00001525878906
+          },
+          "has_input": true,
+          "keyboard_height": 320
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:16:55 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:16:55"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 20 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-publish-整页.png"
+    },
+    {
+      "page": "活动瀑布流",
+      "slug": "events",
+      "path": "pages/events/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1222，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "pass",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true，onPullDownRefresh 已真实触发 1 次（最近一次 17:17:04），列表已重排",
+          "refresh_count": 1
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:17:37 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:17:37"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 21 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "canvas 2d requestAnimationFrame 采样：fps=57，frames=571，采样时长=10012ms，估算丢帧=30（以 60fps 为基准），方式=canvas 2d requestAnimationFrame",
+          "fps": 57,
+          "frames": 571,
+          "sample_ms": 10012,
+          "dropped_frames": 30,
+          "perf_screenshot": "sam-events-性能.png"
+        }
+      },
+      "screenshot": "sam-events-整页.png"
+    },
+    {
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "path": "pages/event-detail/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1152，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=510，输入框 bottom=52，未被遮挡",
+          "input_rect": {
+            "top": -3.866666793823242,
+            "bottom": 52.13333702087402,
+            "left": 24.000001907348633,
+            "right": 360.00003242492676,
+            "width": 336.0000305175781,
+            "height": 56.000003814697266
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实触发 1 次，返回 title=【会员活动】春季产业对接会 报名开启，path=/pages/event-detail/index?id=e1，imageUrl=/assets/share-event.png（本地资源）",
+          "share_title": "【会员活动】春季产业对接会 报名开启",
+          "share_invoked": true
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:18:57 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:18:57"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 21 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "pass",
+          "detail": "wx.requestSubscribeMessage 返回模板 YQk-xHo_id1K_jaUwV9mw9qnzLJNp0yaSInTyIXmDLE 状态=accept（17:18:37），授权弹窗已真实唤起",
+          "template_id": "YQk-xHo_id1K_jaUwV9mw9qnzLJNp0yaSInTyIXmDLE",
+          "status": "accept"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-event-detail-整页.png"
+    },
+    {
+      "page": "电子票",
+      "slug": "ticket",
+      "path": "pages/ticket/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1008，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实触发 1 次，返回 title=【电子票】春季产业对接会，path=/pages/ticket/index?id=e1，imageUrl=/assets/share-ticket.png（本地资源）",
+          "share_title": "【电子票】春季产业对接会",
+          "share_invoked": true
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:20:51 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:20:51"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 9 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "fail",
+          "detail": "真实打开扫码页并从相册选图识别签到码：第一次选中的图片未发现二维码（截图 sam-ticket-扫码-02a-第三轮.png），第二次尝试返回 scanCode:fail cancel；未识别出签到码，扫码签到未通过",
+          "raw_result": "",
+          "err_msg": "scanCode:fail cancel",
+          "attempts": [
+            {
+              "round": 3,
+              "picked": "相册第一张缩略图",
+              "outcome": "未发现二维码（截图 sam-ticket-扫码-02a-第三轮.png）"
+            },
+            {
+              "round": 3,
+              "picked": "相册第二张缩略图",
+              "outcome": "scanCode:fail cancel"
+            }
+          ],
+          "evidence": "第三轮（plan 219034）真实尝试；截图 sam-ticket-扫码-01-第三轮.png、sam-ticket-扫码-02a-第三轮.png"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-ticket-整页.png"
+    },
+    {
+      "page": "会员动态",
+      "slug": "feed",
+      "path": "pages/feed/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1692，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=510，输入框 bottom=266，未被遮挡",
+          "input_rect": {
+            "top": 210.06668090820312,
+            "bottom": 266.0666847229004,
+            "left": 24.000001907348633,
+            "right": 360.00003242492676,
+            "width": 336.0000305175781,
+            "height": 56.000003814697266
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "pass",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true，onPullDownRefresh 已真实触发 1 次（最近一次 17:21:14），列表已重排",
+          "refresh_count": 1
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实触发 1 次，返回 title=【会员动态】禾木科技 的最新分享，path=/pages/feed/index，imageUrl=/assets/share-event.png（本地资源）",
+          "share_title": "【会员动态】禾木科技 的最新分享",
+          "share_invoked": true
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:22:07 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:22:07"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 21 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-feed-整页.png"
+    },
+    {
+      "page": "学院",
+      "slug": "academy",
+      "path": "pages/academy/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=952，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:22:26 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:22:26"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 8 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-academy-整页.png"
+    },
+    {
+      "page": "我的",
+      "slug": "mine",
+      "path": "pages/mine/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x735，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=832，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，本页没有可回退的上一页；返回键的回退行为在 9 个非 tabBar 页上实测",
+          "stack_depth": 1,
+          "pressed": false,
+          "pressed_at": ""
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 22 次且页面未被系统手势弹出；留痕文字 bottom=729 ≤ 底部安全区上沿 735（tabBar 页窗口在 tabBar 之上，页内底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-mine-整页.png"
+    },
+    {
+      "page": "认证",
+      "slug": "verify",
+      "path": "pages/verify/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=1090，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=510，输入框 bottom=-227，未被遮挡",
+          "input_rect": {
+            "top": -250.53334045410156,
+            "bottom": -226.53333854675293,
+            "left": 121.00000762939453,
+            "right": 344.0000228881836,
+            "width": 223.00001525878906,
+            "height": 24.000001907348633
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:23:44 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:23:44"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 10 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "pass",
+          "detail": "wx.chooseMedia 选图成功并完成 wx.compressImage：原始 1142337 字节 -> 压缩后 476982 字节（约 42%），记录时间 17:23:31",
+          "original_bytes": 1142337,
+          "compressed_bytes": 476982
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-verify-整页.png"
+    },
+    {
+      "page": "管家对话",
+      "slug": "steward",
+      "path": "pages/steward/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=384x782，screen=384x854，safeArea={\"width\":384,\"right\":384,\"top\":24,\"left\":0,\"bottom\":854,\"height\":830}，insets top=24 bottom=0 left=0 right=0；页面根节点文档坐标 top=12 height=866，未越入状态栏；底部留痕栏使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 24,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "最近一次实测键盘高度（键盘已收起）=272，可视区底边=510，输入框 bottom=315，未被遮挡",
+          "input_rect": {
+            "top": 259.4666748046875,
+            "bottom": 315.46667861938477,
+            "left": 24.000001907348633,
+            "right": 360.00003242492676,
+            "width": 336.0000305175781,
+            "height": 56.000003814697266
+          },
+          "has_input": true,
+          "keyboard_height": 272
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页 json 未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用",
+          "share_title": "",
+          "share_invoked": false
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=384.0000305175781，最右卡片 right=372（窗口宽 384），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已实际按下系统返回键：本页 onUnload 于 17:24:16 触发（进入本页时页面栈深度 2），已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:24:16"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "横向滑动测试条已真实滑动 11 次且页面未被系统手势弹出；留痕文字 bottom=776 ≤ 底部安全区上沿 782（底部安全区 inset=0px）"
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用",
+          "original_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用",
+          "raw_result": "",
+          "err_msg": ""
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用",
+          "template_id": "",
+          "status": ""
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在流畅度记录范围（仅首页与活动瀑布流采样帧率）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "sam-steward-整页.png"
+    }
+  ],
+  "font_scale_pass": {
+    "baseline_font_size": 16,
+    "baseline_scale_factor": 0,
+    "enlarged_font_size": 26,
+    "enlarged_scale_factor": 1.65,
+    "pages": 12
+  }
+}

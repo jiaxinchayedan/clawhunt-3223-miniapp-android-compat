@@ -1,35 +1,49 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="首页" data-page-slug="home">
-  <view class="banner card">
+  <view class="card banner-card">
+    <t-swiper list="{{banners}}" height="220rpx" autoplay="{{true}}" loop="{{true}}" navigation="{{true}}" />
     <view class="banner-title">会员空间</view>
-    <view class="banner-sub">资源对接 · 活动报名 · 学院课程（虚构演示数据）</view>
+    <view class="muted">资源对接 · 活动报名 · 学院课程（虚构演示数据）</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">站内搜索</view>
+    <view id="home-search" class="input-anchor">
+      <t-search value="{{keyword}}" placeholder="搜索资源或活动" left-icon="" clearable="{{false}}" bind:change="onKeyword" bind:submit="onSearchSubmit" />
+    </view>
   </view>
 
   <view class="card">
     <view class="card-title">功能入口</view>
-    <view class="entry-grid">
-      <view class="entry" wx:for="{{entries}}" wx:key="slug" data-path="{{item.path}}" data-tab="{{item.tab}}" bindtap="goEntry">
-        <view class="entry-icon">{{item.icon}}</view>
-        <view class="entry-name">{{item.name}}</view>
-      </view>
-    </view>
+    <t-grid column="3" hover="{{true}}">
+      <t-grid-item
+        wx:for="{{entries}}"
+        wx:key="slug"
+        text="{{item.name}}"
+        url="{{item.path}}"
+        jump-type="{{item.tab ? 'switch-tab' : 'navigate-to'}}"
+      >
+        <view class="entry-emoji">{{item.icon}}</view>
+      </t-grid-item>
+    </t-grid>
   </view>
 
   <view class="card">
     <view class="card-title">推荐资源</view>
-    <view class="res-item" wx:for="{{list}}" wx:key="id">
-      <view class="res-name">{{item.name}}</view>
-      <view class="muted">{{item.type}} · {{item.city}} · {{item.price}}</view>
-      <view class="res-desc">{{item.desc}}</view>
-    </view>
+    <t-cell-group>
+      <t-cell wx:for="{{list}}" wx:key="id" title="{{item.name}}" description="{{item.desc}}" note="{{item.price}}" />
+    </t-cell-group>
+    <view class="divider"></view>
+    <view class="muted">下拉刷新次数：{{refreshCount}}（最近 {{lastRefreshAt}}）</view>
+    <view class="muted">实测帧率 fps：{{fluencyRecord.fps}}（frames={{fluencyRecord.frames}}，{{fluencyRecord.sampleMs}}ms）</view>
+    <canvas type="2d" id="fps-canvas" class="fps-canvas"></canvas>
   </view>
 
-  <view class="card">
-    <view class="card-title">自检状态</view>
-    <view class="muted">下拉刷新次数：{{refreshCount}}（最近 {{lastRefreshAt}}）</view>
-    <view class="muted">实测帧率 fps：{{fps}}（frames={{fpsFrames}}，{{fpsDuration}}ms）</view>
-    <canvas type="2d" id="fps-canvas" class="fps-canvas"></canvas>
-    <view class="btn ghost" bindtap="measureNow">重新测一次帧率</view>
-    <view class="btn" bindtap="selfCheck">运行 runChecks</view>
-    <view class="muted" wx:if="{{__checks}}">已生成自检结果，可在控制台查看</view>
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+    <t-button theme="light" block bind:tap="onMeasureFps">重新测一次帧率</t-button>
   </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

@@ -1,28 +1,29 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="我的" data-page-slug="mine">
-  <view class="card profile">
-    <view class="avatar">会</view>
-    <view>
-      <view class="profile-name">{{nickname || '未设置昵称'}}</view>
+  <view class="card profile-card">
+    <t-avatar shape="round">会</t-avatar>
+    <view class="profile-text">
+      <view class="profile-name">{{nickname}}</view>
       <view class="muted">{{company}} · {{verified ? '已认证' : '未认证'}}</view>
     </view>
   </view>
 
   <view class="card">
-    <view class="card-title">资料</view>
-    <view class="label">昵称</view>
-    <input id="mine-nick" class="field" focus="{{nickFocus}}" type="text" placeholder="输入昵称（虚构）" value="{{nickname}}" bindinput="onNickname" />
-    <view class="label">企业</view>
-    <input id="mine-company" class="field" type="text" placeholder="输入企业名称（虚构）" value="{{company}}" bindinput="onCompany" />
+    <view class="card-title">入口</view>
+    <t-cell-group>
+      <t-cell title="企业认证" note="去认证" url="/pages/verify/index" jump-type="navigateTo" />
+      <t-cell title="管家对话" note="去咨询" url="/pages/steward/index" jump-type="navigateTo" />
+      <t-cell title="兼容自检汇总与导出" note="导出 JSON" url="/pages/selfcheck/index" jump-type="navigateTo" />
+      <t-cell title="电子票" url="/pages/ticket/index" jump-type="navigateTo" />
+      <t-cell title="会员动态" url="/pages/feed/index" jump-type="navigateTo" />
+      <t-cell title="学院" url="/pages/academy/index" jump-type="navigateTo" />
+    </t-cell-group>
   </view>
 
-  <view class="card">
-    <view class="card-title">入口</view>
-    <view class="row">
-      <view class="btn ghost" data-path="/pages/verify/index" bindtap="go">认证</view>
-      <view class="btn ghost" data-path="/pages/ticket/index" bindtap="go">电子票</view>
-      <view class="btn ghost" data-path="/pages/steward/index" bindtap="go">管家对话</view>
-      <view class="btn ghost" data-path="/pages/feed/index" bindtap="go">会员动态</view>
-      <view class="btn ghost" data-path="/pages/academy/index" bindtap="go">学院</view>
-    </view>
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
   </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

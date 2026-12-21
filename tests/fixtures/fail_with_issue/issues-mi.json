@@ -1,0 +1,23 @@
+{
+  "schema": "clawhunt-compat-issues/1",
+  "order_id": 3223,
+  "device_label": "mi",
+  "issues": [
+    {
+      "id": "AND-001",
+      "page": "首页",
+      "slug": "home",
+      "check_item": "字体缩放",
+      "severity": "medium",
+      "symptom": "真机上「字体缩放」出现可见缺陷",
+      "expected": "按检查项定义不应出现该问题",
+      "actual": "真机实测与期望不符，详见截图",
+      "steps": [
+        "在真机上打开「首页」页",
+        "按手册执行「字体缩放」对应的手势或点击",
+        "观察实际表现并与期望对比"
+      ],
+      "screenshot": "mi-home-font_scale-01.png"
+    }
+  ]
+}

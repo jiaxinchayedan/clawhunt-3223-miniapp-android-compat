@@ -1,37 +1,44 @@
-<view class="page-root" data-page="活动详情与报名" data-page-slug="event-detail">
-  <view class="hero" style="background:{{event.cover}};">
-    <view class="hero-title">{{event.title}}</view>
-    <view class="hero-meta">{{event.date}} · {{event.place}}</view>
-  </view>
+<import src="../../common/compat-panel.wxml"/>
 
+<view class="page-root" data-page="活动详情与报名" data-page-slug="event-detail">
   <view class="card">
-    <view class="card-title">活动信息</view>
-    <view class="muted">费用：{{event.fee}}（金额单位：分）</view>
-    <view class="muted">已报名：{{joined}} 人</view>
-    <view class="divider"></view>
-    <view class="desc">本活动为兼容性被测演示内容，全部信息为虚构数据。报名后可在「电子票」页查看票码并扫码签到。</view>
+    <view class="event-cover" style="background: {{event.cover}};">{{event.title}}</view>
+    <t-cell-group>
+      <t-cell title="时间" note="{{event.date}}" />
+      <t-cell title="地点" note="{{event.place}}" />
+      <t-cell title="费用" note="{{event.fee}}" />
+      <t-cell title="已报名" note="{{event.joined}} 人" />
+    </t-cell-group>
   </view>
 
   <view class="card">
     <view class="card-title">报名</view>
-    <view class="label">联系人</view>
-    <input id="ed-contact" class="field" focus="{{contactFocus}}" type="text" placeholder="联系人姓名（虚构）" value="{{contact}}" bindinput="onContact" />
-    <view class="row" style="margin-top:24rpx;">
-      <view class="btn" bindtap="onJoin">{{joined ? '已报名' : '立即报名'}}</view>
-      <view class="btn ghost" bindtap="goTicket">查看电子票</view>
+    <view id="ed-contact" class="input-anchor">
+      <t-input value="{{contact}}" placeholder="联系人（虚构）" bind:change="onContact" />
     </view>
+    <view class="row page-actions">
+      <t-button theme="primary" size="small" bind:tap="onJoin">立即报名</t-button>
+      <t-button theme="light" size="small" bind:tap="goTicket">查看电子票</t-button>
+    </view>
+    <view class="muted" wx:if="{{joined}}">已报名（本地 mock）：{{joinedAt}}</view>
   </view>
 
   <view class="card">
     <view class="card-title">订阅消息授权</view>
-    <view class="muted">模板 ID（页面常量）：{{tmplId}}</view>
-    <view class="btn" bindtap="onSubscribe">开启报名结果通知</view>
+    <view class="muted">模板 ID：{{tmplId}}（页面常量 SUBSCRIBE_TMPL_ID，真机测试前替换）</view>
+    <t-button theme="light" size="small" bind:tap="onSubscribe">订阅消息授权</t-button>
     <view class="muted" wx:if="{{subscribeText}}">结果：{{subscribeText}}</view>
   </view>
 
   <view class="card">
     <view class="card-title">分享</view>
-    <button class="btn share-btn" open-type="share">分享给会员</button>
-    <view class="muted">分享卡片标题：{{shareTitle}}</view>
+    <t-button theme="primary" size="small" open-type="share">分享活动</t-button>
+    <view class="muted">分享卡片标题：{{sharePayload.title}}</view>
   </view>
+
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+  </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

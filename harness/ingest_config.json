@@ -1,0 +1,429 @@
+{
+  "schema": "clawhunt-compat-ingest-config/1",
+  "order_id": 3223,
+  "platform": "android",
+  "platform_title": "安卓",
+  "raw_dir": "raw",
+  "raw_screenshot_dir": "raw/screenshots",
+  "screenshot_dir": "screenshots",
+  "manifest": "screenshots/manifest.json",
+  "issues_md": "issues/issues.md",
+  "matrix_csv": "matrix/android_compat_matrix.csv",
+  "matrix_md": "matrix/android_compat_matrix.md",
+  "devices_file": "matrix/devices.json",
+  "issue_prefix": "AND",
+  "os_column": "安卓版本",
+  "system_prefix": "Android",
+  "head_columns": [
+    "机型",
+    "档位",
+    "设备",
+    "vendor",
+    "ROM",
+    "安卓版本",
+    "微信版本",
+    "页面",
+    "数据来源"
+  ],
+  "tail_columns": [
+    "notes",
+    "结论",
+    "问题编号",
+    "问题",
+    "截图"
+  ],
+  "export_schema": "clawhunt-compat-device-export/1",
+  "issues_schema": "clawhunt-compat-issues/1",
+  "export_check_keys": [
+    "safe_area",
+    "keyboard",
+    "pull_down",
+    "map_gesture",
+    "map_load",
+    "share_card",
+    "font_scale",
+    "back_behavior",
+    "fullscreen_gesture",
+    "upload",
+    "scan_code",
+    "subscribe_msg",
+    "fluency"
+  ],
+  "result_map": {
+    "pass": "通过",
+    "fail": "问题",
+    "na": "n/a",
+    "pending": "pending",
+    "通过": "通过",
+    "问题": "问题",
+    "n/a": "n/a"
+  },
+  "severity_enum": [
+    "S1阻断",
+    "S2严重",
+    "S3一般"
+  ],
+  "severity_map": {
+    "high": "S1阻断",
+    "medium": "S2严重",
+    "low": "S3一般",
+    "S1阻断": "S1阻断",
+    "S2严重": "S2严重",
+    "S3一般": "S3一般"
+  },
+  "forbidden_words": [
+    "模拟器",
+    "automator",
+    "mock",
+    "devtools"
+  ],
+  "forbidden_wechat_versions": [
+    "8.0.5"
+  ],
+  "rom_missing_text": "未提供（需在 raw/device-<label>.json 的 device.rom 补充）",
+  "baseline_shot_pattern": "{label}-{slug}-整页.png",
+  "screenshot_source": "真机截图（raw/screenshots）",
+  "measured_source": "真机导出（被测小程序自检页）",
+  "devices_status": "等待真机采集",
+  "devices_note": "nominal 为标称值（计划机型与公开规格，非实测）；measured 全部来自 raw/device-<label>.json 的 device 块（真机导出），未采集的机型 measured 为 null 并附原因。",
+  "issue_check_items_extra": [
+    "其他"
+  ],
+  "vendor_brand_map": {
+    "xiaomi": [
+      "xiaomi",
+      "redmi",
+      "poco"
+    ],
+    "huawei_honor": [
+      "huawei",
+      "honor"
+    ],
+    "oppo_vivo": [
+      "oppo",
+      "vivo",
+      "oneplus",
+      "realme"
+    ],
+    "samsung": [
+      "samsung"
+    ]
+  },
+  "fluency": {
+    "file": "matrix/fluency.json",
+    "source_key": "fluency",
+    "pages": [
+      "首页",
+      "活动瀑布流"
+    ],
+    "perf_shot_pattern": "{label}-{slug}-性能.png"
+  },
+  "devices": [
+    {
+      "label": "mi",
+      "name": "小米",
+      "vendor": "xiaomi",
+      "low_end": false,
+      "nominal": {
+        "planned_model": "Redmi Note 11（2201117TG）",
+        "resolution": "1080x2400",
+        "scale": 2.75,
+        "rom": "MIUI（实测 ROM：TKQ1.221114.001 test-keys / V816.0.5.0.TGCMIXM / V816）",
+        "android": "13",
+        "min_touch_px": 132,
+        "note": "标称值（实际机型的公开规格），非实测"
+      }
+    },
+    {
+      "label": "hw",
+      "name": "华为或荣耀",
+      "vendor": "huawei_honor",
+      "low_end": false,
+      "nominal": {
+        "planned_model": "华为 P40（ANA-AN00）",
+        "resolution": "1080x2340",
+        "scale": 3,
+        "rom": "EmotionUI 14.2（实测 ROM：ANA-AN00 4.2.0.120(C00E100R6P3) / 104.2.0.120C00 / EmotionUI_14.2.0）",
+        "android": "12",
+        "min_touch_px": 132,
+        "note": "标称值（实际机型的公开规格），非实测"
+      }
+    },
+    {
+      "label": "ov",
+      "name": "OPPO 或 vivo",
+      "vendor": "oppo_vivo",
+      "low_end": false,
+      "nominal": {
+        "planned_model": "OPPO Reno9",
+        "resolution": "1080x2412",
+        "scale": 3,
+        "rom": "ColorOS 13（标称，待确认）",
+        "android": "13（标称，待确认）",
+        "min_touch_px": 132,
+        "note": "标称值，非实测"
+      }
+    },
+    {
+      "label": "sam",
+      "name": "三星（低配机）",
+      "vendor": "samsung",
+      "low_end": true,
+      "nominal": {
+        "planned_model": "三星 Galaxy A04（SM-A045M）",
+        "resolution": "720x1600",
+        "scale": 1.875,
+        "rom": "One UI Core（实测 ROM：SP1A.210812.016.A045MUBS1AVJ1 / A045MUBS1AVJ1 / 40100）",
+        "android": "12",
+        "min_touch_px": 88,
+        "note": "标称值（实际机型的公开规格），非实测"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "首页",
+      "slug": "home",
+      "path": "pages/home/index",
+      "tab": true
+    },
+    {
+      "name": "资源大厅",
+      "slug": "resources",
+      "path": "pages/resources/index",
+      "tab": true
+    },
+    {
+      "name": "资源地图",
+      "slug": "map",
+      "path": "pages/map/index",
+      "tab": false
+    },
+    {
+      "name": "发布供需",
+      "slug": "publish",
+      "path": "pages/publish/index",
+      "tab": false
+    },
+    {
+      "name": "活动瀑布流",
+      "slug": "events",
+      "path": "pages/events/index",
+      "tab": false
+    },
+    {
+      "name": "活动详情与报名",
+      "slug": "event-detail",
+      "path": "pages/event-detail/index",
+      "tab": false
+    },
+    {
+      "name": "电子票",
+      "slug": "ticket",
+      "path": "pages/ticket/index",
+      "tab": false
+    },
+    {
+      "name": "会员动态",
+      "slug": "feed",
+      "path": "pages/feed/index",
+      "tab": false
+    },
+    {
+      "name": "学院",
+      "slug": "academy",
+      "path": "pages/academy/index",
+      "tab": false
+    },
+    {
+      "name": "我的",
+      "slug": "mine",
+      "path": "pages/mine/index",
+      "tab": true
+    },
+    {
+      "name": "认证",
+      "slug": "verify",
+      "path": "pages/verify/index",
+      "tab": false
+    },
+    {
+      "name": "管家对话",
+      "slug": "steward",
+      "path": "pages/steward/index",
+      "tab": false
+    }
+  ],
+  "checks": [
+    {
+      "key": "font_scale",
+      "name": "字体缩放",
+      "source_key": "font_scale"
+    },
+    {
+      "key": "gesture_conflict",
+      "name": "全面屏手势冲突",
+      "source_key": "fullscreen_gesture"
+    },
+    {
+      "key": "back_behavior",
+      "name": "返回键行为",
+      "source_key": "back_behavior"
+    },
+    {
+      "key": "map_load",
+      "name": "地图加载",
+      "source_key": "map_load"
+    },
+    {
+      "key": "image_upload",
+      "name": "图片上传与压缩",
+      "source_key": "upload"
+    },
+    {
+      "key": "scan_checkin",
+      "name": "扫码签到",
+      "source_key": "scan_code"
+    },
+    {
+      "key": "subscribe_msg",
+      "name": "订阅消息授权弹窗",
+      "source_key": "subscribe_msg"
+    }
+  ],
+  "capabilities": {
+    "home": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": false,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": true
+    },
+    "resources": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": false,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "map": {
+      "keyboard": false,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": true,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "publish": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "events": {
+      "keyboard": false,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": true
+    },
+    "event-detail": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": true,
+      "fluency": false
+    },
+    "ticket": {
+      "keyboard": false,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": true,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "feed": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "academy": {
+      "keyboard": false,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "mine": {
+      "keyboard": false,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": false,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "verify": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": true,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    },
+    "steward": {
+      "keyboard": true,
+      "font_scale": true,
+      "fullscreen_gesture": true,
+      "back_behavior": true,
+      "map_load": false,
+      "upload": false,
+      "scan_code": false,
+      "subscribe_msg": false,
+      "fluency": false
+    }
+  },
+  "capabilities_note": "能力表按重搭后的被测工程 fixtures/mini_app（微信原生 + TypeScript + TDesign 小程序组件，12 个被测页 + pages/selfcheck/index 工具页）源码逐页核对：字体缩放与全面屏手势冲突每页都要测（12 页都挂 common/compat-panel.wxml 的横向手势测试条；字体缩放先在标准字号下记基线，再在微信「我 → 设置 → 通用 → 字体大小」放大后重启小程序重跑，放大后无横向溢出才判通过）；返回键行为只对 9 个非 tabBar 页判定（app.json 的 tabBar 为 home / resources / mine，栈底页返回键直接退出小程序，写 n/a 并注明原因；9 个非 tabBar 页按下系统返回键后本页 onUnload 并回退到上一页，是真实按键后的实测判定）；地图加载以 <map> 组件为准（仅 map 页传 mapSelector）；图片上传与压缩在认证页（upload: true）；扫码签到在电子票页（scan: true）；订阅消息授权弹窗在活动详情与报名页（subscribeTmplId）；流畅度只记录低配机（sam）的首页与活动瀑布流（仅这两页有 fps-canvas，采样 10 秒）。keyboard 一列仅用于与导出 JSON 的 has_input 交叉校验（安卓矩阵没有键盘列）：与重搭前的旧表相比，首页新增搜索框（keyboard=true）、我的页已无输入框（keyboard=false）。若被测工程能力再变化，必须同步更新本表。"
+}

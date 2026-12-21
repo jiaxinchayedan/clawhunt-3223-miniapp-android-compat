@@ -1,0 +1,25 @@
+<template name="compat-panel">
+  <view class="compat-panel">
+    <view class="compat-title">页面内自检结果（检查项 / 判定 / 依据）</view>
+    <view class="compat-empty" wx:if="{{rows.length === 0}}">尚未运行，点击上方「兼容自检」</view>
+    <view class="compat-row" wx:for="{{rows}}" wx:key="key">
+      <view class="compat-row-head">
+        <text class="compat-name">{{item.name}}</text>
+        <text class="compat-result compat-result--{{item.result}}">{{item.result}}</text>
+      </view>
+      <view class="compat-detail">{{item.detail}}</view>
+    </view>
+
+    <view class="gesture-box">
+      <view class="gesture-title">全面屏手势测试条（请横向滑动）</view>
+      <scroll-view class="gesture-strip" scroll-x="true" bindscroll="onGestureScroll" bindtouchstart="onGestureTouch">
+        <view class="gesture-cell" wx:for="{{gestureCells}}" wx:key="*this">横向滑动 {{item}}</view>
+      </scroll-view>
+      <view class="gesture-count">测试条已滑动 {{gestureCount}} 次</view>
+    </view>
+  </view>
+
+  <view class="device-trace">
+    <view class="trace-text">{{trace}}</view>
+  </view>
+</template>

@@ -1,26 +1,41 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="资源大厅" data-page-slug="resources">
   <view class="card">
     <view class="card-title">搜索资源</view>
-    <input id="res-search" class="field" focus="{{searchFocus}}" type="text" placeholder="输入关键词，例如：法务" value="{{keyword}}" bindinput="onKeyword" confirm-type="search" />
-    <view class="row" style="margin-top:16rpx;">
-      <view class="tag {{activeType === item ? 'on' : ''}}" wx:for="{{types}}" wx:key="*this" data-type="{{item}}" bindtap="onType">{{item}}</view>
+    <view id="res-search" class="input-anchor">
+      <t-search value="{{keyword}}" placeholder="输入关键词，例如：法务" left-icon="" clearable="{{false}}" bind:change="onKeyword" />
     </view>
   </view>
 
   <view class="card">
-    <view class="card-title">资源列表（{{list.length}}）</view>
-    <view class="res-item" wx:for="{{list}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
-      <view class="res-name">{{item.name}}</view>
-      <view class="muted">{{item.type}} · {{item.city}} · {{item.price}}</view>
-      <view class="res-desc">{{item.desc}}</view>
-    </view>
-    <view class="muted" wx:if="{{list.length === 0}}">没有匹配的资源</view>
+    <t-tabs value="{{activeType}}" bind:change="onTypeChange">
+      <t-tab-panel wx:for="{{tabs}}" wx:key="value" label="{{item.label}}" value="{{item.value}}">
+        <t-cell-group>
+          <t-cell
+            wx:for="{{item.items}}"
+            wx:for-item="res"
+            wx:key="id"
+            title="{{res.name}}"
+            description="{{res.desc}}"
+            note="{{res.price}}"
+          />
+        </t-cell-group>
+        <view class="muted" wx:if="{{item.items.length === 0}}">没有匹配的资源</view>
+      </t-tab-panel>
+    </t-tabs>
   </view>
 
   <view class="card">
-    <view class="row">
-      <view class="btn" bindtap="goPublish">发布供需</view>
-      <view class="btn ghost" bindtap="goMap">在地图上看</view>
+    <view class="row page-actions">
+      <t-button theme="primary" size="small" bind:tap="goPublish">发布供需</t-button>
+      <t-button theme="light" size="small" bind:tap="goMap">在地图上看</t-button>
     </view>
   </view>
+
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+  </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

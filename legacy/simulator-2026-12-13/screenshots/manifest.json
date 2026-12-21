@@ -1,0 +1,920 @@
+{
+  "schema": "clawhunt-compat-manifest/1",
+  "generated_at": "2026-12-13 13:46:52",
+  "note": "status=collected 表示文件真实存在；status=missing 表示未产出并附原因。截图尺寸为 CSS 像素。",
+  "baseline": [
+    {
+      "file": "mi-home-整页.png",
+      "label": "mi",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-resources-整页.png",
+      "label": "mi",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-map-整页.png",
+      "label": "mi",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-publish-整页.png",
+      "label": "mi",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-events-整页.png",
+      "label": "mi",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-event-detail-整页.png",
+      "label": "mi",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-ticket-整页.png",
+      "label": "mi",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-feed-整页.png",
+      "label": "mi",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-academy-整页.png",
+      "label": "mi",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-mine-整页.png",
+      "label": "mi",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-verify-整页.png",
+      "label": "mi",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "mi-steward-整页.png",
+      "label": "mi",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-home-整页.png",
+      "label": "hw",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-resources-整页.png",
+      "label": "hw",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-map-整页.png",
+      "label": "hw",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-publish-整页.png",
+      "label": "hw",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-events-整页.png",
+      "label": "hw",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-event-detail-整页.png",
+      "label": "hw",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-ticket-整页.png",
+      "label": "hw",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-feed-整页.png",
+      "label": "hw",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-academy-整页.png",
+      "label": "hw",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-mine-整页.png",
+      "label": "hw",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        654
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-verify-整页.png",
+      "label": "hw",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "hw-steward-整页.png",
+      "label": "hw",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 780,
+      "window": [
+        360,
+        708
+      ],
+      "screen": [
+        360,
+        780
+      ]
+    },
+    {
+      "file": "ov-home-整页.png",
+      "label": "ov",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-resources-整页.png",
+      "label": "ov",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-map-整页.png",
+      "label": "ov",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-publish-整页.png",
+      "label": "ov",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-events-整页.png",
+      "label": "ov",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-event-detail-整页.png",
+      "label": "ov",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-ticket-整页.png",
+      "label": "ov",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-feed-整页.png",
+      "label": "ov",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-academy-整页.png",
+      "label": "ov",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-mine-整页.png",
+      "label": "ov",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-verify-整页.png",
+      "label": "ov",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "ov-steward-整页.png",
+      "label": "ov",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-home-整页.png",
+      "label": "sam",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-resources-整页.png",
+      "label": "sam",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-map-整页.png",
+      "label": "sam",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-publish-整页.png",
+      "label": "sam",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-events-整页.png",
+      "label": "sam",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-event-detail-整页.png",
+      "label": "sam",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-ticket-整页.png",
+      "label": "sam",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-feed-整页.png",
+      "label": "sam",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-academy-整页.png",
+      "label": "sam",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-mine-整页.png",
+      "label": "sam",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        674
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-verify-整页.png",
+      "label": "sam",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    },
+    {
+      "file": "sam-steward-整页.png",
+      "label": "sam",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 360,
+      "height": 800,
+      "window": [
+        360,
+        728
+      ],
+      "screen": [
+        360,
+        800
+      ]
+    }
+  ],
+  "problem": []
+}

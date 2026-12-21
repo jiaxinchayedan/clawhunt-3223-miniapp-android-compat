@@ -1,0 +1,23 @@
+{
+  "schema": "clawhunt-compat-issues/1",
+  "order_id": 3223,
+  "device_label": "sam",
+  "issues": [
+    {
+      "id": "AND-001",
+      "page": "电子票",
+      "slug": "ticket",
+      "check_item": "扫码签到",
+      "severity": "low",
+      "symptom": "真实打开扫码页并从相册选图识别签到码：第一次选中的图片未发现二维码（截图 sam-ticket-扫码-02a-第三轮.png），第二次尝试返回 scanCode:fail cancel；未识别出签到码，扫码签到未通过",
+      "expected": "从相册选中的签到码图片被识别，页面写入签到状态（CHK-E1-2026）",
+      "actual": "真实打开扫码页并从相册选图识别签到码：第一次选中的图片未发现二维码（截图 sam-ticket-扫码-02a-第三轮.png），第二次尝试返回 scanCode:fail cancel；未识别出签到码，扫码签到未通过",
+      "steps": [
+        "在 三星 Galaxy A04（SM-A045M，Android 12，微信 8.0.57）上打开被测小程序并进入「电子票」页",
+        "点「保存签到码到相册」把签到码写入系统相册，再点「扫码签到」打开微信扫码页，点右下角相册入口，从相册选图识别",
+        "点页面上的「兼容自检」，读取真实扫码记录"
+      ],
+      "screenshot": "sam-ticket-扫码-02a-第三轮.png"
+    }
+  ]
+}

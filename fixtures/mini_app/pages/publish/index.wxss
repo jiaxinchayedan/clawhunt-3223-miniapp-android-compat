@@ -1,3 +1,10 @@
-.label { font-size: 24rpx; color: #4a4f57; margin: 20rpx 0 10rpx; }
-.textarea { height: 180rpx; }
-.picker { color: #1f2329; }
+.picker-value {
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  color: #1f2329;
+}
+
+.page-actions {
+  gap: 16rpx;
+  margin-top: 24rpx;
+}

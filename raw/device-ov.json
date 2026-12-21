@@ -1,0 +1,920 @@
+{
+  "schema": "clawhunt-compat-device-export/1",
+  "order_id": 3223,
+  "exported_at": "2026-12-21T17:34:10+08:00",
+  "device": {
+    "label": "ov",
+    "model": "PDNM00",
+    "brand": "OPPO",
+    "platform": "android",
+    "system": "Android 12",
+    "rom": "PDNM00_11_F.12 / Q.10444b4-1-2",
+    "wechat_version": "8.0.57",
+    "sdk_version": "3.8.12",
+    "pixel_ratio": 3,
+    "window": {
+      "width": 360,
+      "height": 662
+    },
+    "screen": {
+      "width": 360,
+      "height": 662
+    },
+    "safe_area": {
+      "measured": false,
+      "note": "本次任务在 1100 秒上限被掐断，导出 JSON 未生成，safeArea 数值未留存；页面自检判定安全区通过"
+    },
+    "font_size_setting": 16,
+    "font_size_scale_factor": 1
+  },
+  "pages": [
+    {
+      "page": "首页",
+      "slug": "home",
+      "path": "pages/home/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "tabBar 页不测返回键（返回键行为只在非 tabBar 页测）"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 10 次，页面未被系统手势弹出",
+          "scroll_count": 10
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-home-整页.png"
+    },
+    {
+      "page": "资源大厅",
+      "slug": "resources",
+      "path": "pages/resources/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "tabBar 页不测返回键（返回键行为只在非 tabBar 页测）"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 8 次，页面未被系统手势弹出",
+          "scroll_count": 8
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-resources-整页.png"
+    },
+    {
+      "page": "资源地图",
+      "slug": "map",
+      "path": "pages/map/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "pass",
+          "detail": "地图瓦片加载完成（bindupdated 触发 2 次）",
+          "tile_count": 2
+        },
+        "map_gesture": {
+          "result": "pass",
+          "detail": "真实拖动后 bindregionchange 触发 1 次（causedBy=gesture），update=1，双击放大未触发",
+          "region_change_count": 1
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:20:18 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:20:18"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 10 次，页面未被系统手势弹出",
+          "scroll_count": 10
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-map-整页.png"
+    },
+    {
+      "page": "发布供需",
+      "slug": "publish",
+      "path": "pages/publish/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=311（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 311.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:21:59 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:21:59"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 12 次，页面未被系统手势弹出",
+          "scroll_count": 12
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-publish-整页.png"
+    },
+    {
+      "page": "活动瀑布流",
+      "slug": "events",
+      "path": "pages/events/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:22:30 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:22:30"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 10 次，页面未被系统手势弹出",
+          "scroll_count": 10
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-events-整页.png"
+    },
+    {
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "path": "pages/event-detail/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实回调并返回卡片（path=/pages/event-detail/index?id=e1，imageUrl=/assets/share-event.png）；实际发送被风控拦截",
+          "payload": {
+            "path": "/pages/event-detail/index?id=e1",
+            "imageUrl": "/assets/share-event.png"
+          }
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:25:45 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:25:45"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 9 次，页面未被系统手势弹出",
+          "scroll_count": 9
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "pass",
+          "detail": "wx.requestSubscribeMessage 成功，status=accept，模板 ID YQk-xHo_id1K_jaUwV9mw9qnzLJNp0yaSInTyIXmDLE（17:25:32）",
+          "record": {
+            "ok": true,
+            "status": "accept",
+            "errMsg": "",
+            "tmplId": "YQk-xHo_id1K_jaUwV9mw9qnzLJNp0yaSInTyIXmDLE",
+            "at": "17:25:32"
+          }
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-event-detail-整页.png"
+    },
+    {
+      "page": "电子票",
+      "slug": "ticket",
+      "path": "pages/ticket/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实回调并返回卡片（path=/pages/ticket/index?id=e1，imageUrl=/assets/share-ticket.png）；实际发送被风控拦截",
+          "payload": {
+            "path": "/pages/ticket/index?id=e1",
+            "imageUrl": "/assets/share-ticket.png"
+          }
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:27:16 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:27:16"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 8 次，页面未被系统手势弹出",
+          "scroll_count": 8
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "pass",
+          "detail": "相册识图 wx.scanCode 成功，rawResult=CHK-E1-2026，签到码已解析并写入页面签到状态（17:26:53）",
+          "raw_result": "CHK-E1-2026",
+          "record": {
+            "ok": true,
+            "rawData": "Q0hLLUUxLTIwMjY=",
+            "errMsg": "",
+            "at": "17:26:53"
+          }
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-ticket-整页.png"
+    },
+    {
+      "page": "会员动态",
+      "slug": "feed",
+      "path": "pages/feed/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 已真实回调并返回卡片（path=/pages/feed/index，imageUrl=/assets/share-event.png）；实际发送被风控拦截",
+          "payload": {
+            "path": "/pages/feed/index",
+            "imageUrl": "/assets/share-event.png"
+          }
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:29:31 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:29:31"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 9 次，页面未被系统手势弹出",
+          "scroll_count": 9
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-feed-整页.png"
+    },
+    {
+      "page": "学院",
+      "slug": "academy",
+      "path": "pages/academy/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:29:50 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:29:50"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 8 次，页面未被系统手势弹出",
+          "scroll_count": 8
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-academy-整页.png"
+    },
+    {
+      "page": "我的",
+      "slug": "mine",
+      "path": "pages/mine/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "tabBar 页不测返回键（返回键行为只在非 tabBar 页测）"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 9 次，页面未被系统手势弹出",
+          "scroll_count": 9
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-mine-整页.png"
+    },
+    {
+      "page": "认证",
+      "slug": "verify",
+      "path": "pages/verify/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:33:38 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:33:38"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 9 次，页面未被系统手势弹出",
+          "scroll_count": 9
+        },
+        "upload": {
+          "result": "pass",
+          "detail": "选图后 wx.compressImage：原始 2491 字节 → 压缩后 2774 字节",
+          "original_bytes": 2491,
+          "compressed_bytes": 2774
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-verify-整页.png"
+    },
+    {
+      "page": "管家对话",
+      "slug": "steward",
+      "path": "pages/steward/index",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "页面自检判定安全区通过；本次任务的导出 JSON 未生成，safeArea 数值未留存（运行日志：window=360x662，screen=360x662）"
+        },
+        "keyboard": {
+          "result": "pass",
+          "detail": "实测键盘高度=215（键盘收起后记录），页面自检判定输入框未被遮挡",
+          "keyboard_height": 215.0,
+          "has_input": true
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未声明 enablePullDownRefresh，下拉刷新检查不适用",
+          "refresh_count": 0
+        },
+        "map_load": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图加载检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用",
+          "region_change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pending",
+          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "已真实按下系统返回键：本页 onUnload 于 17:34:11 触发，进入首页时页面栈深度 2，已回退到上一页且小程序未退出",
+          "stack_depth": 2,
+          "pressed": true,
+          "pressed_at": "17:34:11"
+        },
+        "fullscreen_gesture": {
+          "result": "pass",
+          "detail": "真实横滑页面底部测试条，scroll 回调 10 次，页面未被系统手势弹出",
+          "scroll_count": 10
+        },
+        "upload": {
+          "result": "na",
+          "detail": "本页没有图片上传入口，图片上传与压缩检查不适用"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码签到检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息入口，订阅消息授权弹窗检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本机不是低配机，按工单不做流畅度采样（低配机的首页与活动瀑布流各采样 10 秒并录屏）",
+          "fps": 0,
+          "frames": 0,
+          "sample_ms": 0,
+          "dropped_frames": 0
+        }
+      },
+      "screenshot": "ov-steward-整页.png"
+    }
+  ],
+  "reconstructed": {
+    "source": "plan 219031 的运行日志（running.log）与截图",
+    "reason": "任务在 1100 秒上限被掐断，标准轮 12 页已完成但导出 JSON 未生成",
+    "missing": [
+      "safeArea 数值",
+      "字体放大轮（font_scale 全部 pending）"
+    ],
+    "note": "device.font_size_scale_factor 设备未上报，按 1 记录；screen 取自整页截图尺寸（1080x1986 / dpr 3）"
+  }
+}

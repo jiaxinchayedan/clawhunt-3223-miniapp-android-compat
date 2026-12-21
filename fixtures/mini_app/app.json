@@ -11,7 +11,8 @@
     "pages/academy/index",
     "pages/mine/index",
     "pages/verify/index",
-    "pages/steward/index"
+    "pages/steward/index",
+    "pages/selfcheck/index"
   ],
   "window": {
     "backgroundTextStyle": "dark",

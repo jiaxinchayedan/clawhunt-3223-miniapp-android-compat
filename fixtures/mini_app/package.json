@@ -1,0 +1,17 @@
+{
+  "name": "mini-app-compat-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "会员空间平台 · 小程序兼容性被测工程（12 页 + 自检页；微信原生 + TypeScript + TDesign 小程序组件）",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verify": "python scripts/verify_project.py"
+  },
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.1"
+  },
+  "devDependencies": {
+    "miniprogram-api-typings": "^5.3.2",
+    "typescript": "^7.1.2"
+  }
+}

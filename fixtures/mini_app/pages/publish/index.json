@@ -1,3 +1,10 @@
 {
-  "navigationBarTitleText": "发布供需"
+  "navigationBarTitleText": "发布供需",
+  "usingComponents": {
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-form": "tdesign-miniprogram/form/form",
+    "t-form-item": "tdesign-miniprogram/form-item/form-item",
+    "t-input": "tdesign-miniprogram/input/input",
+    "t-textarea": "tdesign-miniprogram/textarea/textarea"
+  }
 }

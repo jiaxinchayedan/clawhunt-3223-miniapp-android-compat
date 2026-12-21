@@ -1,3 +1,11 @@
 {
-  "navigationBarTitleText": "认证"
+  "navigationBarTitleText": "认证",
+  "usingComponents": {
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-form": "tdesign-miniprogram/form/form",
+    "t-form-item": "tdesign-miniprogram/form-item/form-item",
+    "t-image": "tdesign-miniprogram/image/image",
+    "t-input": "tdesign-miniprogram/input/input",
+    "t-textarea": "tdesign-miniprogram/textarea/textarea"
+  }
 }

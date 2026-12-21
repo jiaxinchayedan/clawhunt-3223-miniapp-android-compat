@@ -1,20 +1,49 @@
+<import src="../../common/compat-panel.wxml"/>
+
 <view class="page-root" data-page="资源地图" data-page-slug="map">
   <view class="map-wrap">
-    <map id="res-map" class="map" latitude="{{latitude}}" longitude="{{longitude}}" scale="{{mapScale}}" markers="{{markers}}" enable-zoom="true" enable-scroll="true" enable-rotate="false" show-location="false" bindregionchange="onRegionChange" bindtap="onMapTap"></map>
+    <map
+      id="res-map"
+      class="map"
+      latitude="{{latitude}}"
+      longitude="{{longitude}}"
+      scale="{{mapScale}}"
+      markers="{{markers}}"
+      enable-zoom="true"
+      enable-scroll="true"
+      enable-rotate="{{false}}"
+      show-location="{{false}}"
+      bindregionchange="onRegionChange"
+      bindmarkertap="onMarkerTap"
+      bindupdated="onMapUpdated"
+      bindtap="onMapTap"
+    ></map>
   </view>
 
   <view class="card">
     <view class="card-title">附近资源</view>
-    <view class="muted">当前缩放 scale={{mapScale}}，手势回调 {{mapChangeCount}} 次</view>
-    <view class="row" style="margin-top:12rpx;">
-      <view class="btn ghost" bindtap="zoomIn">放大</view>
-      <view class="btn ghost" bindtap="zoomOut">缩小</view>
-      <view class="btn ghost" bindtap="resetCenter">回到中心</view>
+    <t-cell-group>
+      <t-cell title="视野变化回调（bindregionchange）" note="{{regionChangeCount}} 次" />
+      <t-cell title="手势触发 / 接口触发" note="{{regionGestureCount}} / {{regionUpdateCount}}" />
+      <t-cell title="地图渲染完成（bindupdated）" note="{{mapUpdatedCount}} 次" />
+      <t-cell title="当前选中标记" note="{{pickedTitle || '未选择'}}" />
+    </t-cell-group>
+    <view class="row page-actions">
+      <t-tag size="small">{{pickedCallout || '点击地图标记查看'}}</t-tag>
+      <t-button theme="light" size="small" bind:tap="zoomIn">放大</t-button>
+      <t-button theme="light" size="small" bind:tap="zoomOut">缩小</t-button>
+      <t-button theme="light" size="small" bind:tap="resetCenter">回到中心</t-button>
     </view>
     <view class="divider"></view>
-    <view class="res-item" wx:for="{{markers}}" wx:key="id" data-id="{{item.id}}" bindtap="focusMarker">
+    <view class="res-item" wx:for="{{markers}}" wx:key="id" data-id="{{item.id}}" bindtap="onFocusMarker">
       <view class="res-name">{{item.title}}</view>
-      <view class="muted">{{item.callout}}</view>
+      <view class="muted">{{item.callout.content}}</view>
     </view>
   </view>
+
+  <view class="compat-actions">
+    <t-button theme="primary" block bind:tap="onSelfCheck" loading="{{checking}}">兼容自检</t-button>
+  </view>
+
+  <template is="compat-panel" data="{{rows: checkRows, trace: trace, gestureCells: gestureCells, gestureCount: gestureScrollCount}}" />
 </view>

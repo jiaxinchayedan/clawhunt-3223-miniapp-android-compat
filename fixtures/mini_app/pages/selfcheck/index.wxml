@@ -1,0 +1,52 @@
+<view class="page-root" data-page="自检汇总" data-page-slug="selfcheck">
+  <view class="card">
+    <view class="card-title">机型档位（device.label）</view>
+    <t-tabs value="{{label}}" bind:change="onLabelChange">
+      <t-tab-panel wx:for="{{labels}}" wx:key="label" label="{{item.name}}" value="{{item.label}}" />
+    </t-tabs>
+    <view class="muted">当前 label：{{label}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">订单号（order_id）</view>
+    <t-tabs value="{{orderId}}" bind:change="onOrderChange">
+      <t-tab-panel wx:for="{{orderIds}}" wx:key="*this" label="{{item}}" value="{{item}}" />
+    </t-tabs>
+    <view class="muted">当前 order_id：{{orderId}}（3223 仓库导出时切到 3223）</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">系统 ROM 版本（device.rom，手填）</view>
+    <t-input value="{{rom}}" placeholder="例如 MIUI 14.0.5 / One UI Core 5.1" bind:change="onRomChange" />
+    <view class="muted">微信 API 不提供系统 ROM 版本，只能手填；导出 JSON 会写进 device.rom（未填则为空串）。安卓矩阵的 ROM 列必须非空，iOS 单不要求。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">12 页最近一次自检结果</view>
+    <t-cell-group>
+      <t-cell
+        wx:for="{{rows}}"
+        wx:key="slug"
+        title="{{item.page}}"
+        description="{{item.ran ? 'pass ' + item.pass + ' / fail ' + item.fail + ' / pending ' + item.pending + ' / na ' + item.na : '尚未自检'}}"
+        note="{{item.slug}}"
+      />
+    </t-cell-group>
+    <view class="row page-actions">
+      <t-button theme="primary" size="small" bind:tap="onCopy">复制 JSON</t-button>
+      <t-button theme="light" size="small" bind:tap="onRefresh">刷新汇总</t-button>
+    </view>
+    <view class="muted" wx:if="{{exportedAt}}">最近导出时间：{{exportedAt}}（已复制：{{copied}}）</view>
+  </view>
+
+  <view class="card" wx:if="{{jsonPreview}}">
+    <view class="card-title">导出 JSON 预览</view>
+    <scroll-view class="json-preview" scroll-y="true">
+      <text class="json-text">{{jsonPreview}}</text>
+    </scroll-view>
+  </view>
+
+  <view class="device-trace">
+    <view class="trace-text">{{trace}}</view>
+  </view>
+</view>

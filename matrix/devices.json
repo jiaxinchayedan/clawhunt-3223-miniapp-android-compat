@@ -1,154 +1,182 @@
 {
   "schema": "clawhunt-compat-devices/1",
   "order_id": 3223,
-  "status": "待客户确认",
-  "note": "nominal 字段为计划机型的公开规格标称值（非实测，待客户确认）；measured 字段由 harness/generate.py 从 mp.systemInfo() 写入，未采集的机型 measured 为 null 并附原因。",
+  "status": "已真机采集",
+  "note": "nominal 为标称值（计划机型与公开规格，非实测）；measured 全部来自 raw/device-<label>.json 的 device 块（真机导出），未采集的机型 measured 为 null 并附原因。",
   "devices": [
     {
       "label": "mi",
-      "name": "小米 13",
+      "name": "小米",
       "vendor": "xiaomi",
       "low_end": false,
       "nominal": {
+        "planned_model": "Redmi Note 11（2201117TG）",
         "resolution": "1080x2400",
-        "scale": 3,
-        "rom": "MIUI 14（标称，待确认）",
-        "android": "13（标称，待确认）",
-        "min_touch_px": 132
+        "scale": 2.75,
+        "rom": "MIUI（实测 ROM：TKQ1.221114.001 test-keys / V816.0.5.0.TGCMIXM / V816）",
+        "android": "13",
+        "min_touch_px": 132,
+        "note": "标称值（实际机型的公开规格），非实测"
       },
       "measured": {
-        "model": "小米 自定义",
-        "brand": "devtools",
-        "platform": "devtools",
-        "system": "Android 5.0",
-        "wechat_version": "8.0.5",
-        "SDKVersion": "3.5.8",
-        "pixelRatio": 3,
-        "windowWidth": 360,
-        "windowHeight": 654,
-        "screenWidth": 360,
-        "screenHeight": 780,
-        "safeArea": {
-          "top": 24,
-          "left": 0,
-          "right": 360,
-          "bottom": 780,
-          "width": 360,
-          "height": 756
+        "model": "2201117TG",
+        "brand": "Redmi",
+        "platform": "android",
+        "system": "Android 13",
+        "wechat_version": "8.0.57",
+        "SDKVersion": "3.8.12",
+        "pixelRatio": 2.75,
+        "window": {
+          "width": 393,
+          "height": 728
         },
-        "collected_at": "2026-12-13T05:17:14.031Z",
-        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+        "screen": {
+          "width": 393,
+          "height": 857
+        },
+        "safeArea": {
+          "top": 34,
+          "left": 0,
+          "right": 393,
+          "bottom": 857,
+          "width": 393,
+          "height": 823
+        },
+        "font_size_setting": 16,
+        "font_size_scale_factor": 1,
+        "collected_at": "2026-12-21T12:03:12+08:00",
+        "source": "真机导出（被测小程序自检页）"
       },
       "measured_reason": ""
     },
     {
       "label": "hw",
-      "name": "荣耀 80",
+      "name": "华为或荣耀",
       "vendor": "huawei_honor",
       "low_end": false,
       "nominal": {
-        "resolution": "1080x2400",
+        "planned_model": "华为 P40（ANA-AN00）",
+        "resolution": "1080x2340",
         "scale": 3,
-        "rom": "MagicOS 7（标称，待确认）",
-        "android": "12（标称，待确认）",
-        "min_touch_px": 132
+        "rom": "EmotionUI 14.2（实测 ROM：ANA-AN00 4.2.0.120(C00E100R6P3) / 104.2.0.120C00 / EmotionUI_14.2.0）",
+        "android": "12",
+        "min_touch_px": 132,
+        "note": "标称值（实际机型的公开规格），非实测"
       },
       "measured": {
-        "model": "华为/荣耀 自定义",
-        "brand": "devtools",
-        "platform": "devtools",
-        "system": "Android 5.0",
-        "wechat_version": "8.0.5",
-        "SDKVersion": "3.5.8",
+        "model": "ANA-AN00",
+        "brand": "HUAWEI",
+        "platform": "android",
+        "system": "Android 12",
+        "wechat_version": "8.0.57",
+        "SDKVersion": "3.8.12",
         "pixelRatio": 3,
-        "windowWidth": 360,
-        "windowHeight": 654,
-        "screenWidth": 360,
-        "screenHeight": 780,
+        "window": {
+          "width": 360,
+          "height": 604
+        },
+        "screen": {
+          "width": 360,
+          "height": 738
+        },
         "safeArea": {
-          "top": 24,
+          "top": 47,
           "left": 0,
           "right": 360,
-          "bottom": 780,
+          "bottom": 738,
           "width": 360,
-          "height": 756
+          "height": 691
         },
-        "collected_at": "2026-12-13T05:19:51.514Z",
-        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+        "font_size_setting": 16,
+        "font_size_scale_factor": 1,
+        "collected_at": "2026-12-21T11:01:25+08:00",
+        "source": "真机导出（被测小程序自检页）"
       },
       "measured_reason": ""
     },
     {
       "label": "ov",
-      "name": "OPPO Reno9",
+      "name": "OPPO 或 vivo",
       "vendor": "oppo_vivo",
       "low_end": false,
       "nominal": {
+        "planned_model": "OPPO Reno9",
         "resolution": "1080x2412",
         "scale": 3,
         "rom": "ColorOS 13（标称，待确认）",
         "android": "13（标称，待确认）",
-        "min_touch_px": 132
+        "min_touch_px": 132,
+        "note": "标称值，非实测"
       },
       "measured": {
-        "model": "OPPO/vivo 自定义",
-        "brand": "devtools",
-        "platform": "devtools",
-        "system": "Android 5.0",
-        "wechat_version": "8.0.5",
-        "SDKVersion": "3.5.8",
+        "model": "PDNM00",
+        "brand": "OPPO",
+        "platform": "android",
+        "system": "Android 12",
+        "wechat_version": "8.0.57",
+        "SDKVersion": "3.8.12",
         "pixelRatio": 3,
-        "windowWidth": 360,
-        "windowHeight": 674,
-        "screenWidth": 360,
-        "screenHeight": 800,
-        "safeArea": {
-          "top": 24,
-          "left": 0,
-          "right": 360,
-          "bottom": 800,
+        "window": {
           "width": 360,
-          "height": 776
+          "height": 662
         },
-        "collected_at": "2026-12-13T05:22:18.478Z",
-        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+        "screen": {
+          "width": 360,
+          "height": 662
+        },
+        "safeArea": {
+          "measured": false,
+          "note": "本次任务在 1100 秒上限被掐断，导出 JSON 未生成，safeArea 数值未留存；页面自检判定安全区通过"
+        },
+        "font_size_setting": 16,
+        "font_size_scale_factor": 1,
+        "collected_at": "2026-12-21T17:34:10+08:00",
+        "source": "真机导出（被测小程序自检页）"
       },
       "measured_reason": ""
     },
     {
       "label": "sam",
-      "name": "三星 Galaxy A14",
+      "name": "三星（低配机）",
       "vendor": "samsung",
       "low_end": true,
       "nominal": {
+        "planned_model": "三星 Galaxy A04（SM-A045M）",
         "resolution": "720x1600",
-        "scale": 2,
-        "rom": "One UI Core 5（标称，待确认）",
-        "android": "13（标称，待确认）",
-        "min_touch_px": 88
+        "scale": 1.875,
+        "rom": "One UI Core（实测 ROM：SP1A.210812.016.A045MUBS1AVJ1 / A045MUBS1AVJ1 / 40100）",
+        "android": "12",
+        "min_touch_px": 88,
+        "note": "标称值（实际机型的公开规格），非实测"
       },
       "measured": {
-        "model": "三星低配 自定义",
-        "brand": "devtools",
-        "platform": "devtools",
-        "system": "Android 5.0",
-        "wechat_version": "8.0.5",
-        "SDKVersion": "3.5.8",
-        "pixelRatio": 2,
-        "windowWidth": 360,
-        "windowHeight": 674,
-        "screenWidth": 360,
-        "screenHeight": 800,
+        "model": "SM-A045M",
+        "brand": "samsung",
+        "platform": "android",
+        "system": "Android 12",
+        "wechat_version": "8.0.57",
+        "SDKVersion": "3.8.12",
+        "pixelRatio": 1.875,
+        "window": {
+          "width": 384,
+          "height": 714
+        },
+        "screen": {
+          "width": 384,
+          "height": 854
+        },
         "safeArea": {
           "top": 24,
           "left": 0,
-          "right": 360,
-          "bottom": 800,
-          "width": 360,
-          "height": 776
+          "right": 384,
+          "bottom": 854,
+          "width": 384,
+          "height": 830
         },
-        "collected_at": "2026-12-13T05:24:21.247Z",
-        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+        "font_size_setting": 16,
+        "font_size_scale_factor": 1.65,
+        "collected_at": "2026-12-21T17:29:17+08:00",
+        "source": "真机导出（被测小程序自检页）"
       },
       "measured_reason": ""
     }
