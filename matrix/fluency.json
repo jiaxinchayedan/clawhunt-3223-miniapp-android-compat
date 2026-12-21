@@ -1,6 +1,6 @@
 {
   "schema": "clawhunt-compat-fluency/1",
-  "generated_at": "2026-12-21 21:02:19",
+  "generated_at": "2026-12-21 21:17:32",
   "low_end_device_label": "sam",
   "note": "数据全部来自低配真机导出（raw/device-sam.json 的 fluency 检查项）与真机性能截图；不含任何模拟器样本。",
   "records": [

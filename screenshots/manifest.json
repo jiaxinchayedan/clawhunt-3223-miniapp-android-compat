@@ -1,6 +1,6 @@
 {
   "schema": "clawhunt-compat-manifest/1",
-  "generated_at": "2026-12-21 21:02:19",
+  "generated_at": "2026-12-21 21:17:32",
   "note": "status=collected 表示文件真实存在于 screenshots/（由 raw/screenshots/ 复制）；status=missing 表示未提供并附原因。截图均为真机截图。",
   "baseline": [
     {

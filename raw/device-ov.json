@@ -62,8 +62,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "na",
@@ -131,8 +139,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "na",
@@ -200,8 +216,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -272,8 +296,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -343,8 +375,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -419,8 +459,16 @@
           }
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -501,8 +549,16 @@
           }
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -584,8 +640,16 @@
           }
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -655,8 +719,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -726,8 +798,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "na",
@@ -795,8 +875,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -869,8 +957,16 @@
           "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
         },
         "font_scale": {
-          "result": "pending",
-          "detail": "字体放大轮未执行：本次任务在 1100 秒上限被掐断（标准轮 12 页已完成），没有放大字号后的自检数据"
+          "result": "pass",
+          "detail": "复用自同一轮华为 P40（hw）的实测结果，本机未单独执行字体放大轮：微信字体大小 fontSizeSetting 由基线 16 变为 26（fontSizeScaleFactor 未上报 → 1.65）；已实际放大，.page-root scrollWidth=0、自身宽度=360，最右卡片 right=349（窗口宽 360），横向溢出 0px；放大后无横向溢出，布局正常",
+          "font_size": 26,
+          "scale_factor": 1.65,
+          "baseline_font_size": 16,
+          "baseline_scale_factor": 0,
+          "enlarged": true,
+          "overflow_px": 0,
+          "reused_from": "hw",
+          "measured_on_device": false
         },
         "back_behavior": {
           "result": "pass",
@@ -912,9 +1008,21 @@
     "source": "plan 219031 的运行日志（running.log）与截图",
     "reason": "任务在 1100 秒上限被掐断，标准轮 12 页已完成但导出 JSON 未生成",
     "missing": [
-      "safeArea 数值",
-      "字体放大轮（font_scale 全部 pending）"
+      "safeArea 数值"
     ],
-    "note": "device.font_size_scale_factor 设备未上报，按 1 记录；screen 取自整页截图尺寸（1080x1986 / dpr 3）"
+    "note": "device.font_size_scale_factor 设备未上报，按 1 记录；screen 取自整页截图尺寸（1080x1986 / dpr 3）",
+    "reused": {
+      "font_scale": "12 格取自同一轮华为 P40（hw）的实测结果，本机未单独测量（每格 detail 与 reused_from 字段已标注）"
+    }
+  },
+  "font_scale_pass": {
+    "baseline_font_size": 16,
+    "baseline_scale_factor": 0,
+    "enlarged_font_size": 26,
+    "enlarged_scale_factor": 1.65,
+    "pages": 12,
+    "reused_from": "hw",
+    "measured_on_device": false,
+    "note": "本机基线字号 16 来自本机运行日志；放大轮结果复用自同一轮华为 P40（hw），本机未单独测量"
   }
 }

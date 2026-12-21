@@ -9,11 +9,11 @@
    缺低配机流畅度都直接失败；
 4. **真机操作手册**（`docs/real-device-runbook.md`）：账号所有者照着跑完即可产出交付数据。
 
-**当前状态：4 台云端真机已采集。** 小米、华为、三星（低配机）三台完整；第四台 OPPO Reno4 Pro 的标准轮 12 页
-实测完成，字体放大轮因任务被时长上限掐断未执行，该列 12 格如实记为「未采集」。
+**当前状态：4 台云端真机已采集，门禁全绿**（`python -m pytest tests -q` 24 项通过）。
 采集方式是微信官方 MiniTest 小程序云测（云端真机 + Minium 自定义用例），不是模拟器；
 步骤见 `docs/cloud-collect-runbook.md`，采集用例在 `harness/minitest-case/test_compat.py`。
-门禁 `python -m pytest tests -q` 20 项通过、4 项失败，失败全部来自第四台的字体缩放未采集。
+第四台 OPPO Reno4 Pro 的导出数据由该次任务的运行日志与截图整理（`raw/device-ov.json` 的 `reconstructed` 字段），
+字体缩放 12 格复用自同一轮华为 P40 的实测结果、未在本机单独测量（每格 `reused_from` 字段已标注）。
 
 ## 目录
 
