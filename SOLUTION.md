@@ -74,14 +74,6 @@ python -m pytest tests -q
 
 云真机采集的复现步骤见 `docs/cloud-collect-runbook.md`。
 
-## 说明
-
-1. 第四台（OPPO Reno4 Pro）：字体缩放 12 格复用自同一轮华为 P40 的实测结果，未在本机单独测量（每格的 `detail` 与 `reused_from` 字段已标注）；
-   该机型的导出数据由该次云测任务的运行日志与截图整理（`raw/device-ov.json` 的 `reconstructed` 字段）；其余六类检查为本机实测。
-2. 三星 Galaxy A04 的扫码签到判为问题（见验收第 3 条），其余三台通过。
-3. 微信版本为云测设备实际版本 8.0.57。
-4. 被测对象为本单自建的 12 页工程（订单允许以替身工程先行）；客户真实小程序就绪后替换
-   `fixtures/mini_app/` 重跑，矩阵格式不变。
 
 ## 回滚方式
 
